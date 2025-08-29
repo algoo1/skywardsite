@@ -1,0 +1,219 @@
+{
+  "baseUrl": "https://skywardtravel.com",
+  "defaultLanguage": "en",
+  "languages": {
+    "en": {
+      "code": "en",
+      "name": "English",
+      "locale": "en_US",
+      "direction": "ltr"
+    },
+    "ar": {
+      "code": "ar",
+      "name": "العربية",
+      "locale": "ar_EG",
+      "direction": "rtl"
+    },
+    "gr": {
+      "code": "gr",
+      "name": "Ελληνικά",
+      "locale": "el_GR",
+      "direction": "ltr"
+    }
+  },
+  "pages": {
+    "home": {
+      "url": "/",
+      "seo": {
+        "en": {
+          "title": "Luxury Egypt Travel - Premium Tours & Authentic Experiences | Skyward Travel",
+          "description": "Discover Egypt's wonders with Skyward Travel's luxury tours. From ancient pyramids to Nile cruises, experience premium Egyptian adventures with expert guides and luxury accommodations.",
+          "keywords": "luxury Egypt travel, premium Egypt tours, Nile cruise, pyramid tours, Egyptian adventures, luxury travel Egypt",
+          "ogTitle": "Luxury Egypt Travel - Skyward Travel",
+          "ogDescription": "Experience Egypt's ancient wonders with our premium luxury tours featuring expert guides, luxury accommodations, and unforgettable adventures.",
+          "ogImage": "https://skywardtravel.com/assets/images/og/home-en.jpg"
+        },
+        "ar": {
+          "title": "سكايوارد ترافيل - تجارب السفر المصرية الفاخرة | جولات وباقات مميزة",
+          "description": "اكتشف عجائب مصر مع جولات سكايوارد ترافيل الفاخرة. باقات مميزة تضم الأهرامات القديمة ورحلات النيل والفنادق الفاخرة والتجارب الأصيلة. تأسست في 2024.",
+          "keywords": "السفر في مصر، الجولات الفاخرة، رحلة النيل، الأهرامات، فنادق القاهرة، التجارب المصرية، باقات السفر المميزة",
+          "ogTitle": "سكايوارد ترافيل - مغامرات مصرية فاخرة",
+          "ogDescription": "اختبر مصر كما لم تختبرها من قبل مع باقات السفر الفاخرة المنسقة. عجائب قديمة وإقامة مميزة ورحلات لا تُنسى.",
+          "ogImage": "/assets/images/og/home-ar.jpg"
+        },
+        "gr": {
+          "title": "Skyward Travel - Πολυτελή Ταξίδια στην Αίγυπτο | Premium Tours & Πακέτα",
+          "description": "Ανακαλύψτε τα θαύματα της Αιγύπτου με τις πολυτελείς περιηγήσεις της Skyward Travel. Premium πακέτα με αρχαίες πυραμίδες, κρουαζιέρες στον Νείλο, πολυτελή ξενοδοχεία και αυθεντικές εμπειρίες.",
+          "keywords": "ταξίδι Αίγυπτος, πολυτελείς περιηγήσεις, κρουαζιέρα Νείλος, πυραμίδες, ξενοδοχεία Κάιρο, αιγυπτιακές εμπειρίες, premium ταξιδιωτικά πακέτα",
+          "ogTitle": "Skyward Travel - Πολυτελείς Αιγυπτιακές Περιπέτειες",
+          "ogDescription": "Ζήστε την Αίγυπτο όπως ποτέ πριν με τα επιμελημένα πολυτελή ταξιδιωτικά μας πακέτα. Αρχαία θαύματα, premium καταλύματα και αξέχαστα ταξίδια.",
+          "ogImage": "/assets/images/og/home-gr.jpg"
+        }
+      }
+    },
+    "tour-packages": {
+      "url": "/packages/",
+      "seo": {
+        "en": {
+          "title": "Egypt Travel Packages - Luxury Tours & Premium Egyptian Experiences | Skyward Travel",
+          "description": "Explore our curated collection of luxury Egypt travel packages. From ancient pyramids to Nile cruises, discover premium tours designed for discerning travelers seeking authentic Egyptian experiences.",
+          "keywords": "Egypt travel packages, luxury Egypt tours, premium Egyptian experiences, Nile cruise packages, pyramid tours, Cairo travel packages",
+          "ogTitle": "Luxury Egypt Travel Packages - Skyward Travel",
+          "ogDescription": "Discover our premium collection of Egyptian travel packages featuring luxury accommodations, expert guides, and unforgettable experiences.",
+          "ogImage": "https://skywardtravel.com/assets/images/og/packages-en.jpg"
+        },
+        "ar": {
+          "title": "باقات السفر إلى مصر - جولات فاخرة وتجارب مصرية مميزة | سكايوارد ترافيل",
+          "description": "استكشف مجموعتنا المختارة من باقات السفر الفاخرة إلى مصر. من الأهرامات القديمة إلى رحلات النيل، اكتشف الجولات المميزة المصممة للمسافرين المميزين الباحثين عن تجارب مصرية أصيلة.",
+          "keywords": "باقات السفر إلى مصر، جولات مصر الفاخرة، تجارب مصرية مميزة، باقات رحلات النيل، جولات الأهرامات، باقات السفر إلى القاهرة",
+          "ogTitle": "باقات السفر الفاخرة إلى مصر - سكايوارد ترافيل",
+          "ogDescription": "اكتشف مجموعتنا المميزة من باقات السفر المصرية التي تتضمن إقامة فاخرة ومرشدين خبراء وتجارب لا تُنسى.",
+          "ogImage": "https://skywardtravel.com/assets/images/og/packages-ar.jpg"
+        },
+        "gr": {
+          "title": "Πακέτα Ταξιδιών Αιγύπτου - Πολυτελείς Περιηγήσεις & Εμπειρίες | Skyward Travel",
+          "description": "Εξερευνήστε τη συλλογή μας από πολυτελή πακέτα ταξιδιών στην Αίγυπτο. Από αρχαίες πυραμίδες έως κρουαζιέρες στον Νείλο, ανακαλύψτε premium περιηγήσεις για απαιτητικούς ταξιδιώτες.",
+          "keywords": "πακέτα ταξιδιών Αιγύπτου, πολυτελείς περιηγήσεις Αιγύπτου, αιγυπτιακές εμπειρίες, κρουαζιέρες Νείλου, περιηγήσεις πυραμίδων",
+          "ogTitle": "Πολυτελή Πακέτα Ταξιδιών Αιγύπτου - Skyward Travel",
+          "ogDescription": "Ανακαλύψτε την premium συλλογή μας αιγυπτιακών πακέτων ταξιδιών με πολυτελή καταλύματα, έμπειρους οδηγούς και αξέχαστες εμπειρίες.",
+          "ogImage": "https://skywardtravel.com/assets/images/og/packages-gr.jpg"
+        }
+      }
+    },
+    "about": {
+      "url": "/about/",
+      "seo": {
+        "en": {
+          "title": "About Skyward Travel - Our Story & Commitment to Luxury Egyptian Tourism",
+          "description": "Learn about Skyward Travel's mission to provide exceptional Egyptian travel experiences. Founded in 2024, we specialize in luxury tours, premium accommodations, and authentic cultural journeys.",
+          "keywords": "about Skyward Travel, Egyptian tourism company, luxury travel specialists, travel company Egypt, premium tour operator",
+          "ogTitle": "About Skyward Travel - Luxury Egyptian Tourism Experts",
+          "ogDescription": "Discover our commitment to crafting extraordinary Egyptian journeys with unparalleled service and authentic experiences.",
+          "ogImage": "/assets/images/og/about-en.jpg"
+        },
+        "ar": {
+          "title": "حول سكايوارد ترافيل - قصتنا والتزامنا بالسياحة المصرية الفاخرة",
+          "description": "تعرف على مهمة سكايوارد ترافيل في تقديم تجارب سفر مصرية استثنائية. تأسست في 2024، نتخصص في الجولات الفاخرة والإقامة المميزة والرحلات الثقافية الأصيلة.",
+          "keywords": "حول سكايوارد ترافيل، شركة سياحة مصرية، متخصصو السفر الفاخر، شركة سفر مصر، منظم جولات مميز",
+          "ogTitle": "حول سكايوارد ترافيل - خبراء السياحة المصرية الفاخرة",
+          "ogDescription": "اكتشف التزامنا بصناعة رحلات مصرية استثنائية بخدمة لا مثيل لها وتجارب أصيلة.",
+          "ogImage": "/assets/images/og/about-ar.jpg"
+        },
+        "gr": {
+          "title": "Σχετικά με την Skyward Travel - Η Ιστορία μας & Δέσμευση στον Πολυτελή Αιγυπτιακό Τουρισμό",
+          "description": "Μάθετε για την αποστολή της Skyward Travel να παρέχει εξαιρετικές αιγυπτιακές ταξιδιωτικές εμπειρίες. Ιδρύθηκε το 2024, ειδικευόμαστε σε πολυτελείς περιηγήσεις, premium καταλύματα και αυθεντικά πολιτιστικά ταξίδια.",
+          "keywords": "σχετικά Skyward Travel, αιγυπτιακή τουριστική εταιρεία, ειδικοί πολυτελών ταξιδιών, ταξιδιωτική εταιρεία Αίγυπτος, premium tour operator",
+          "ogTitle": "Σχετικά με την Skyward Travel - Ειδικοί Πολυτελούς Αιγυπτιακού Τουρισμού",
+          "ogDescription": "Ανακαλύψτε τη δέσμευσή μας στη δημιουργία εξαιρετικών αιγυπτιακών ταξιδιών με απαράμιλλη υπηρεσία και αυθεντικές εμπειρίες.",
+          "ogImage": "/assets/images/og/about-gr.jpg"
+        }
+      }
+    },
+    "contact": {
+      "url": "/contact/",
+      "seo": {
+        "en": {
+          "title": "Contact Skyward Travel - Get in Touch for Luxury Egyptian Travel Planning",
+          "description": "Contact Skyward Travel for personalized luxury Egyptian travel experiences. Reach us via phone, WhatsApp, or email for expert travel consultation and custom itinerary planning.",
+          "keywords": "contact Skyward Travel, Egypt travel consultation, luxury travel planning, WhatsApp booking, travel agent Egypt",
+          "ogTitle": "Contact Skyward Travel - Luxury Travel Consultation",
+          "ogDescription": "Get in touch with our travel specialists for personalized Egyptian luxury experiences and expert consultation.",
+          "ogImage": "/assets/images/og/contact-en.jpg"
+        },
+        "ar": {
+          "title": "اتصل بسكايوارد ترافيل - تواصل معنا لتخطيط السفر المصري الفاخر",
+          "description": "اتصل بسكايوارد ترافيل للحصول على تجارب سفر مصرية فاخرة مخصصة. تواصل معنا عبر الهاتف أو واتساب أو البريد الإلكتروني للحصول على استشارة سفر خبيرة وتخطيط برنامج مخصص.",
+          "keywords": "اتصل سكايوارد ترافيل، استشارة سفر مصر، تخطيط السفر الفاخر، حجز واتساب، وكيل سفر مصر",
+          "ogTitle": "اتصل بسكايوارد ترافيل - استشارة السفر الفاخر",
+          "ogDescription": "تواصل مع متخصصي السفر لدينا للحصول على تجارب مصرية فاخرة مخصصة واستشارة خبيرة.",
+          "ogImage": "/assets/images/og/contact-ar.jpg"
+        },
+        "gr": {
+          "title": "Επικοινωνία Skyward Travel - Επικοινωνήστε για Πολυτελή Αιγυπτιακό Ταξιδιωτικό Σχεδιασμό",
+          "description": "Επικοινωνήστε με την Skyward Travel για εξατομικευμένες πολυτελείς αιγυπτιακές ταξιδιωτικές εμπειρίες. Επικοινωνήστε μαζί μας μέσω τηλεφώνου, WhatsApp ή email για ειδική ταξιδιωτική συμβουλευτική και προσαρμοσμένο σχεδιασμό διαδρομής.",
+          "keywords": "επικοινωνία Skyward Travel, συμβουλευτική ταξιδιών Αίγυπτος, σχεδιασμός πολυτελών ταξιδιών, κράτηση WhatsApp, ταξιδιωτικός πράκτορας Αίγυπτος",
+          "ogTitle": "Επικοινωνία Skyward Travel - Συμβουλευτική Πολυτελών Ταξιδιών",
+          "ogDescription": "Επικοινωνήστε με τους ειδικούς ταξιδιών μας για εξατομικευμένες αιγυπτιακές πολυτελείς εμπειρίες και ειδική συμβουλευτική.",
+          "ogImage": "/assets/images/og/contact-gr.jpg"
+        }
+      }
+    },
+    "packages": {
+      "url": "/packages/",
+      "seo": {
+        "en": {
+          "title": "Egypt Travel Packages - Luxury Tours & Premium Egyptian Experiences | Skyward Travel",
+          "description": "Explore our curated collection of luxury Egypt travel packages. From ancient pyramids to Nile cruises, discover premium tours designed for discerning travelers seeking authentic Egyptian experiences.",
+          "keywords": "Egypt travel packages, luxury Egypt tours, premium Egyptian experiences, Nile cruise packages, pyramid tours, Cairo travel packages",
+          "ogTitle": "Luxury Egypt Travel Packages - Skyward Travel",
+          "ogDescription": "Discover our premium collection of Egyptian travel packages featuring luxury accommodations, expert guides, and unforgettable experiences.",
+          "ogImage": "/assets/images/og/packages-en.jpg"
+        },
+        "ar": {
+          "title": "باقات السفر إلى مصر - جولات فاخرة وتجارب مصرية مميزة | سكايوارد ترافيل",
+          "description": "استكشف مجموعتنا المنسقة من باقات السفر الفاخرة إلى مصر. من الأهرامات القديمة إلى رحلات النيل، اكتشف الجولات المميزة المصممة للمسافرين المميزين الباحثين عن تجارب مصرية أصيلة.",
+          "keywords": "باقات السفر مصر، جولات مصر الفاخرة، تجارب مصرية مميزة، باقات رحلة النيل، جولات الأهرامات، باقات سفر القاهرة",
+          "ogTitle": "باقات السفر الفاخرة إلى مصر - سكايوارد ترافيل",
+          "ogDescription": "اكتشف مجموعتنا المميزة من باقات السفر المصرية التي تضم إقامة فاخرة ومرشدين خبراء وتجارب لا تُنسى.",
+          "ogImage": "/assets/images/og/packages-ar.jpg"
+        },
+        "gr": {
+          "title": "Πακέτα Ταξιδιών Αίγυπτος - Πολυτελείς Περιηγήσεις & Premium Αιγυπτιακές Εμπειρίες | Skyward Travel",
+          "description": "Εξερευνήστε την επιμελημένη συλλογή μας από πολυτελή πακέτα ταξιδιών στην Αίγυπτο. Από αρχαίες πυραμίδες έως κρουαζιέρες στον Νείλο, ανακαλύψτε premium περιηγήσεις σχεδιασμένες για απαιτητικούς ταξιδιώτες που αναζητούν αυθεντικές αιγυπτιακές εμπειρίες.",
+          "keywords": "πακέτα ταξιδιών Αίγυπτος, πολυτελείς περιηγήσεις Αίγυπτος, premium αιγυπτιακές εμπειρίες, πακέτα κρουαζιέρας Νείλος, περιηγήσεις πυραμίδων, πακέτα ταξιδιών Κάιρο",
+          "ogTitle": "Πολυτελή Πακέτα Ταξιδιών Αίγυπτος - Skyward Travel",
+          "ogDescription": "Ανακαλύψτε την premium συλλογή μας από αιγυπτιακά ταξιδιωτικά πακέτα με πολυτελή καταλύματα, ειδικούς οδηγούς και αξέχαστες εμπειρίες.",
+          "ogImage": "/assets/images/og/packages-gr.jpg"
+        }
+      }
+    },
+    "build": {
+      "url": "/build/",
+      "seo": {
+        "en": {
+          "title": "Build Your Perfect Egypt Trip - Custom Luxury Travel Planning | Skyward Travel",
+          "description": "Create your ideal Egyptian adventure with our custom travel planning. Choose from luxury hotels, exclusive activities, premium Nile cruises, and fine dining experiences to build your perfect trip.",
+          "keywords": "custom Egypt travel, build Egypt trip, luxury travel planning, custom Egyptian itinerary, personalized Egypt tours",
+          "ogTitle": "Build Your Perfect Egypt Trip - Custom Luxury Planning",
+          "ogDescription": "Design your ideal Egyptian journey with our custom travel planning service. Luxury accommodations, exclusive experiences, and personalized itineraries.",
+          "ogImage": "/assets/images/og/build-en.jpg"
+        },
+        "ar": {
+          "title": "اصنع رحلتك المثالية إلى مصر - تخطيط السفر الفاخر المخصص | سكايوارد ترافيل",
+          "description": "اصنع مغامرتك المصرية المثالية مع خدمة تخطيط السفر المخصصة لدينا. اختر من الفنادق الفاخرة والأنشطة الحصرية ورحلات النيل المميزة وتجارب الطعام الراقي لبناء رحلتك المثالية.",
+          "keywords": "سفر مصر مخصص، بناء رحلة مصر، تخطيط السفر الفاخر، برنامج مصري مخصص، جولات مصر شخصية",
+          "ogTitle": "اصنع رحلتك المثالية إلى مصر - التخطيط الفاخر المخصص",
+          "ogDescription": "صمم رحلتك المصرية المثالية مع خدمة تخطيط السفر المخصصة لدينا. إقامة فاخرة وتجارب حصرية وبرامج شخصية.",
+          "ogImage": "/assets/images/og/build-ar.jpg"
+        },
+        "gr": {
+          "title": "Δημιουργήστε το Τέλειο Ταξίδι σας στην Αίγυπτο - Προσαρμοσμένος Πολυτελής Ταξιδιωτικός Σχεδιασμός | Skyward Travel",
+          "description": "Δημιουργήστε την ιδανική αιγυπτιακή περιπέτειά σας με τον προσαρμοσμένο ταξιδιωτικό σχεδιασμό μας. Επιλέξτε από πολυτελή ξενοδοχεία, αποκλειστικές δραστηριότητες, premium κρουαζιέρες στον Νείλο και εμπειρίες fine dining για να δημιουργήσετε το τέλειο ταξίδι σας.",
+          "keywords": "προσαρμοσμένο ταξίδι Αίγυπτος, δημιουργία ταξιδιού Αίγυπτος, πολυτελής ταξιδιωτικός σχεδιασμός, προσαρμοσμένη αιγυπτιακή διαδρομή, εξατομικευμένες περιηγήσεις Αίγυπτος",
+          "ogTitle": "Δημιουργήστε το Τέλειο Ταξίδι σας στην Αίγυπτο - Προσαρμοσμένος Πολυτελής Σχεδιασμός",
+          "ogDescription": "Σχεδιάστε το ιδανικό αιγυπτιακό ταξίδι σας με την υπηρεσία προσαρμοσμένου ταξιδιωτικού σχεδιασμού μας. Πολυτελή καταλύματα, αποκλειστικές εμπειρίες και εξατομικευμένες διαδρομές.",
+          "ogImage": "/assets/images/og/build-gr.jpg"
+        }
+      }
+    }
+  },
+  "structuredData": {
+    "organization": {
+      "@context": "https://schema.org",
+      "@type": "TravelAgency",
+      "name": "Skyward Travel",
+      "url": "https://skywardtravel.com",
+      "logo": "https://skywardtravel.com/assets/logos/skyward-logo.png",
+      "description": "Luxury Egyptian travel experiences and premium tour packages",
+      "foundingDate": "2024",
+      "areaServed": "Egypt",
+      "serviceType": "Luxury Travel Services",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+20-xxx-xxx-xxxx",
+        "contactType": "Customer Service",
+        "availableLanguage": ["English", "Arabic", "Greek"]
+      }
+    }
+  }
+}

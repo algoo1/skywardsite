@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants - Skyward Travel</title>
+    <meta name="description" content="Discover exceptional dining experiences in Egypt with Skyward Travel. From traditional cuisine to fine dining establishments.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <a href="index.html" class="logo">
+                        <img src="./image/logo.png" alt="Skyward Travel" class="logo-img">
+                        <span class="logo-text">Skyward Travel</span>
+                    </a>
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link" data-translate="nav-home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="packages.html" class="nav-link" data-translate="nav-packages">Packages</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link" data-translate="nav-about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="index.html#get-in-touch" class="nav-link" data-translate="nav-contact">Contact</a>
+                        </li>
+                        <li class="nav-item mobile-language-switcher">
+                            <div class="mobile-lang-container">
+                                <span class="mobile-lang-label" data-translate="Language">Language</span>
+                                <div class="mobile-lang-buttons">
+                                    <button class="lang-btn mobile-lang-btn active" data-lang="en">English</button>
+                                    <button class="lang-btn mobile-lang-btn" data-lang="ar">العربية</button>
+                                    <button class="lang-btn mobile-lang-btn" data-lang="gr">Ελληνικά</button>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="language-switcher" aria-label="Language switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ar">AR</button>
+                    <button class="lang-btn" data-lang="gr">GR</button>
+                </div>
+                </div>
+                
+                <div class="nav-toggle" id="navToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Category Hero Section -->
+    <section class="category-hero">
+        <div class="category-hero-image">
+            <img src="./image/2 luxor.jpg" alt="Fine Dining" loading="eager">
+            <div class="category-hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="category-hero-content">
+                <h1 data-translate="restaurants-category-title">Fine Dining</h1>
+                <p data-translate="restaurants-category-subtitle">Savor the authentic flavors of Egypt in exceptional settings</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurants Grid -->
+    <section class="category-items">
+        <div class="container">
+            <div class="items-grid">
+                <div class="item-card" data-aos="fade-up">
+                    <div class="item-image">
+                        <img src="./image/2 luxor.jpg" alt="Nile View Restaurant" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="restaurant-nile-view-title">Nile View Terrace</h3>
+                        <p data-translate="restaurant-nile-view-desc">Elegant riverside dining with panoramic Nile views and contemporary Egyptian cuisine.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openRestaurantDetail('nile-view')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="item-image">
+                        <img src="./image/egypt-nile.jpg" alt="Traditional Egyptian Restaurant" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="restaurant-traditional-title">Heritage Kitchen</h3>
+                        <p data-translate="restaurant-traditional-desc">Authentic Egyptian flavors served in a beautifully restored traditional setting.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openRestaurantDetail('heritage-kitchen')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="item-image">
+                        <img src="./image/2 luxor.jpg" alt="Rooftop Restaurant" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="restaurant-rooftop-title">Sky Lounge Cairo</h3>
+                        <p data-translate="restaurant-rooftop-desc">Sophisticated rooftop dining with stunning city views and international cuisine.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openRestaurantDetail('sky-lounge')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="item-image">
+                        <img src="./image/egypt-nile.jpg" alt="Seafood Restaurant" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="restaurant-seafood-title">Red Sea Catch</h3>
+                        <p data-translate="restaurant-seafood-desc">Fresh seafood specialties from the Red Sea served in an elegant coastal atmosphere.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openRestaurantDetail('red-sea-catch')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="item-image">
+                        <img src="./image/2 luxor.jpg" alt="Garden Restaurant" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="restaurant-garden-title">Oasis Garden</h3>
+                        <p data-translate="restaurant-garden-desc">Tranquil garden dining with Mediterranean and Middle Eastern fusion cuisine.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openRestaurantDetail('oasis-garden')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="item-image">
+                        <img src="./image/egypt-nile.jpg" alt="Historic Restaurant" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="restaurant-historic-title">Pharaoh's Table</h3>
+                        <p data-translate="restaurant-historic-desc">Dine like royalty in this historic venue featuring ancient Egyptian-inspired cuisine.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openRestaurantDetail('pharaohs-table')">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Detail Modal -->
+    <div id="restaurantDetailModal" class="detail-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeRestaurantDetail()">&times;</span>
+            
+            <!-- Restaurant Detail Hero -->
+            <div class="detail-hero">
+                <img id="detailRestaurantHeroImage" src="" alt="" loading="lazy">
+                <div class="detail-hero-overlay"></div>
+                <div class="detail-hero-content">
+                    <h2 id="detailRestaurantName"></h2>
+                </div>
+            </div>
+            
+            <!-- Restaurant Detail Content -->
+            <div class="detail-content">
+                <div class="detail-description">
+                    <h3 data-translate="restaurant-about-title">About This Restaurant</h3>
+                    <p id="detailRestaurantDescription"></p>
+                </div>
+                
+                <div class="detail-gallery">
+                    <h3 data-translate="restaurant-gallery-title">Gallery</h3>
+                    <div id="detailRestaurantGallery" class="gallery-grid"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Logo and Description -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="Skyward Travel" class="logo-img">
+                        <span class="logo-text">Skyward Travel</span>
+                    </div>
+                    <p class="footer-description" data-translate="Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.">Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.</p>
+                    <div class="footer-whatsapp">
+                        <a href="#" class="btn btn-whatsapp" onclick="openWhatsApp()" data-translate="Contact on WhatsApp">Contact on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Footer Navigation -->
+                <div class="footer-nav">
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Explore">Explore</h4>
+                        <ul>
+                            <li><a href="index.html" data-translate="Home">Home</a></li>
+                            <li><a href="packages.html" data-translate="Packages">Packages</a></li>
+
+                            <li><a href="about.html" data-translate="About">About</a></li>
+                            <li><a href="index.html#get-in-touch" data-translate="Contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Services">Services</h4>
+                        <ul>
+                            <li><a href="activities.html" data-translate="Activities">Activities</a></li>
+                            <li><a href="cruises.html" data-translate="Cruises">Cruises</a></li>
+                            <li><a href="restaurants.html" data-translate="Restaurants">Restaurants</a></li>
+                            <li><a href="hotel-detail.html" data-translate="Hotels">Hotels</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Contact Info">Contact Info</h4>
+                        <ul>
+                            <li><span data-translate="Phone">Phone</span>: +20 123 456 7890</li>
+                            <li><span data-translate="Email">Email</span>: info@skywardtravel.com</li>
+                            <li><span data-translate="Location">Location</span>: <span data-translate="Cairo, Egypt">Cairo, Egypt</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright" data-translate="© 2024 Skyward Travel. All rights reserved.">© 2024 Skyward Travel. All rights reserved.</p>
+                    <div class="footer-language">
+                        <span data-translate="Language">Language</span>:
+                        <button class="lang-btn footer-lang-btn" data-lang="en">English</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="ar">العربية</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="gr">Ελληνικά</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script src="multilingual.js"></script>
+</body>
+</html>

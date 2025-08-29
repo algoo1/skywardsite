@@ -1,0 +1,353 @@
+{
+  "languages": {
+    "en": {
+      "meta": {
+        "title": "Skyward Travel - Luxury Egypt Travel Experiences",
+        "description": "Discover Egypt's wonders with Skyward Travel. Luxury packages, curated experiences, and personalized service since 2024.",
+        "keywords": "Egypt travel, luxury tours, Cairo hotels, Nile cruises, Egyptian adventures"
+      },
+      "navigation": {
+        "home": "Home",
+        "packages": "Packages",
+        "build_plan": "Build Your Plan",
+        "about": "About",
+        "contact": "Contact"
+      },
+      "homepage": {
+        "hero_title": "Discover Egypt's Timeless Wonders",
+        "hero_subtitle": "Curated luxury experiences that unveil the mysteries of ancient Egypt with modern elegance",
+        "hero_cta": "Explore Packages",
+        "packages_title": "Curated Travel Experiences",
+        "packages_subtitle": "Handpicked journeys designed for the discerning traveler",
+        "build_plan_title": "Build Your Perfect Journey",
+        "build_plan_subtitle": "Customize every detail of your Egyptian adventure",
+        "about_title": "Crafting Extraordinary Journeys",
+        "about_text": "Founded in 2024, Skyward Travel specializes in creating bespoke luxury experiences across Egypt. We believe every journey should be as unique as the traveler embarking upon it.",
+        "contact_title": "Start Your Journey",
+        "contact_subtitle": "Our travel specialists are ready to craft your perfect Egyptian experience"
+      },
+      "packages": {
+        "cairo_heritage": {
+          "title": "Cairo Heritage Explorer",
+          "description": "Immerse yourself in the ancient wonders of Cairo, from the iconic Pyramids of Giza to the treasures of the Egyptian Museum",
+          "full_description": "Experience the heart of ancient Egypt with our carefully curated Cairo Heritage Explorer package. Walk in the footsteps of pharaohs as you explore the last remaining Wonder of the Ancient World, the Great Pyramid of Giza. Discover the enigmatic Sphinx and delve into the rich history preserved within the Egyptian Museum's vast collection.",
+          "inclusions": ["Private guided tours of Pyramids and Sphinx", "Egyptian Museum with expert Egyptologist", "Luxury accommodation in historic Cairo", "Traditional Egyptian cuisine experiences", "Private transportation throughout"],
+          "exclusions": ["International flights", "Personal expenses", "Optional activities", "Travel insurance"]
+        },
+        "nile_luxury": {
+          "title": "Nile Luxury Cruise",
+          "description": "Sail the legendary Nile River aboard a luxury vessel, discovering ancient temples and timeless landscapes",
+          "full_description": "Embark on a journey through time aboard our luxury Nile cruise. Witness the sun rise over ancient temples, explore the Valley of the Kings, and experience the romance of the Nile as pharaohs once did. Each day brings new archaeological wonders and breathtaking scenery.",
+          "inclusions": ["5-star luxury Nile cruise vessel", "All meals and beverages onboard", "Expert Egyptologist guide", "Temple visits and excursions", "Spa and wellness facilities"],
+          "exclusions": ["International flights", "Shore excursion tips", "Personal spa treatments", "Travel insurance"]
+        },
+        "alexandria_coastal": {
+          "title": "Alexandria Coastal Escape",
+          "description": "Explore the Mediterranean jewel of Alexandria, where ancient history meets coastal elegance",
+          "full_description": "Discover the cosmopolitan charm of Alexandria, once home to the legendary Library and Lighthouse. Stroll along the Mediterranean coastline, explore Greco-Roman ruins, and experience the unique blend of cultures that defines this historic port city.",
+          "inclusions": ["Boutique coastal accommodation", "Private city tours with historian", "Mediterranean cuisine experiences", "Library of Alexandria visit", "Coastal excursions"],
+          "exclusions": ["International flights", "Personal shopping", "Optional water activities", "Travel insurance"]
+        }
+      },
+      "build_plan": {
+        "hero_title": "Build Your Perfect Egyptian Journey",
+        "hero_subtitle": "Customize every aspect of your luxury travel experience",
+        "hotels_title": "Luxury Hotels",
+        "hotels_description": "Handpicked accommodations that blend comfort with authentic Egyptian hospitality",
+        "activities_title": "Unique Experiences",
+        "activities_description": "Curated activities that reveal Egypt's hidden treasures and cultural richness",
+        "cruises_title": "Nile Cruises",
+        "cruises_description": "Luxury vessels offering intimate journeys along the legendary Nile River",
+        "restaurants_title": "Culinary Journeys",
+        "restaurants_description": "Exceptional dining experiences showcasing Egypt's rich culinary heritage"
+      },
+      "about": {
+        "hero_title": "About Skyward Travel",
+        "hero_subtitle": "Crafting extraordinary journeys since 2024",
+        "story_title": "Our Story",
+        "story_p1": "Founded in 2024, Skyward Travel emerged from a passion for sharing Egypt's extraordinary heritage with discerning travelers. We believe that true luxury lies not in excess, but in the careful curation of authentic, meaningful experiences.",
+        "story_p2": "Our team of local experts and travel specialists work tirelessly to craft journeys that go beyond the ordinary. We partner with the finest hotels, most knowledgeable guides, and most authentic experiences to ensure every moment of your Egyptian adventure is exceptional.",
+        "story_p3": "From the bustling souks of Cairo to the serene temples along the Nile, we create pathways to discovery that honor both Egypt's ancient legacy and your personal travel aspirations.",
+        "values_title": "Our Values",
+        "value_craftsmanship": "Craftsmanship",
+        "value_craftsmanship_desc": "Every journey is meticulously designed with attention to the finest details",
+        "value_discretion": "Discretion",
+        "value_discretion_desc": "We provide personalized service while respecting your privacy and preferences",
+        "value_comfort": "Comfort",
+        "value_comfort_desc": "Luxury accommodations and seamless logistics ensure effortless travel",
+        "cta_title": "Ready to Begin Your Journey?",
+        "cta_subtitle": "Speak to a Travel Specialist",
+        "cta_button": "Start Planning on WhatsApp"
+      },
+      "contact": {
+        "hero_title": "Get in Touch with Skyward",
+        "hero_subtitle": "Our travel specialists are ready to craft your perfect Egyptian experience",
+        "phone_label": "Phone",
+        "whatsapp_label": "WhatsApp",
+        "email_label": "Email",
+        "office_label": "Office",
+        "office_address": "Cairo, Egypt",
+        "cta_primary": "Start Planning on WhatsApp",
+        "cta_secondary": "Connect on WhatsApp"
+      },
+      "hotels": {
+        "hero_title": "Luxury Hotels in Egypt",
+        "hero_subtitle": "Handpicked accommodations that blend comfort with authentic Egyptian hospitality",
+        "cairo_marriott": {
+          "title": "Cairo Marriott Hotel",
+          "description": "Iconic luxury hotel in the heart of Cairo with Nile views and world-class amenities",
+          "location": "Zamalek, Cairo",
+          "features": ["Nile River views", "Multiple dining options", "Spa and wellness center", "Business facilities"]
+        },
+        "sofitel_cairo": {
+          "title": "Sofitel Cairo Nile El Gezirah",
+          "description": "French elegance meets Egyptian charm in this sophisticated Nile-side retreat",
+          "location": "Gezira Island, Cairo",
+          "features": ["Panoramic Nile views", "French cuisine", "Luxury spa", "Opera House proximity"]
+        },
+        "steigenberger_pyramids": {
+          "title": "Steigenberger Pyramids Cairo",
+          "description": "Unparalleled pyramid views from this luxury resort-style hotel",
+          "location": "Giza, Cairo",
+          "features": ["Direct pyramid views", "Resort amenities", "Multiple pools", "Golf course access"]
+        }
+      },
+      "activities": {
+        "hero_title": "Unique Egyptian Experiences",
+        "hero_subtitle": "Curated activities that reveal Egypt's hidden treasures and cultural richness",
+        "pyramid_tour": {
+          "title": "Private Pyramid Exploration",
+          "description": "Exclusive access to the Great Pyramid with expert Egyptologist guide"
+        },
+        "nile_felucca": {
+          "title": "Traditional Nile Felucca",
+          "description": "Sail the Nile on a traditional wooden boat at sunset"
+        },
+        "khan_khalili": {
+          "title": "Khan el-Khalili Bazaar Tour",
+          "description": "Navigate Cairo's historic bazaar with a local cultural guide"
+        }
+      },
+      "cruises": {
+        "hero_title": "Luxury Nile Cruises",
+        "hero_subtitle": "Luxury vessels offering intimate journeys along the legendary Nile River",
+        "sanctuary_sun_boat": {
+          "title": "Sanctuary Sun Boat IV",
+          "description": "Ultra-luxury boutique cruise with only 36 suites"
+        },
+        "oberoi_philae": {
+          "title": "The Oberoi Philae",
+          "description": "Elegant luxury cruise between Luxor and Aswan"
+        },
+        "sonesta_moon_goddess": {
+          "title": "Sonesta Moon Goddess",
+          "description": "Classic luxury with modern amenities and panoramic views"
+        }
+      },
+      "restaurants": {
+        "hero_title": "Culinary Journeys",
+        "hero_subtitle": "Exceptional dining experiences showcasing Egypt's rich culinary heritage",
+        "sequoia": {
+          "title": "Sequoia",
+          "description": "Elegant Nile-side dining with Mediterranean and Middle Eastern cuisine"
+        },
+        "abou_el_sid": {
+          "title": "Abou El Sid",
+          "description": "Authentic Egyptian cuisine in a traditional atmospheric setting"
+        },
+        "zitouni": {
+          "title": "Zitouni",
+          "description": "Fine dining Lebanese cuisine with panoramic Cairo views"
+        }
+      },
+      "common": {
+        "view_details": "View Details",
+        "book_now": "Book Now",
+        "learn_more": "Learn More",
+        "close": "Close",
+        "book_whatsapp": "Book on WhatsApp",
+        "view_booking": "View on Booking.com",
+        "inclusions": "Inclusions",
+        "exclusions": "Exclusions",
+        "features": "Features",
+        "location": "Location"
+      },
+      "alt_text": {
+        "logo": "Skyward Travel luxury Egypt travel logo",
+        "hero_cairo": "Panoramic view of Cairo skyline with ancient pyramids in the distance",
+        "hero_nile": "Luxury cruise ship sailing on the Nile River at sunset",
+        "hero_alexandria": "Mediterranean coastline of Alexandria with historic architecture",
+        "pyramid_giza": "The Great Pyramid of Giza with tourists exploring the ancient wonder",
+        "nile_cruise": "Elegant luxury cruise ship on the Nile River",
+        "egyptian_museum": "Interior of the Egyptian Museum showcasing ancient artifacts",
+        "khan_khalili": "Bustling Khan el-Khalili bazaar with traditional crafts and spices",
+        "alexandria_library": "Modern Library of Alexandria with its distinctive architecture",
+        "hotel_nile_view": "Luxury hotel room with panoramic Nile River views",
+        "egyptian_cuisine": "Traditional Egyptian dishes beautifully presented",
+        "felucca_sunset": "Traditional felucca sailboat on the Nile at golden hour",
+        "about_lifestyle": "Elegant travelers enjoying a luxury Egyptian experience",
+        "contact_travel": "Professional travel consultation in an elegant office setting"
+      }
+    },
+    "ar": {
+      "meta": {
+        "title": "سكاي وارد ترافيل - تجارب السفر الفاخرة في مصر",
+        "description": "اكتشف عجائب مصر مع سكاي وارد ترافيل. باقات فاخرة وتجارب منسقة وخدمة شخصية منذ 2024.",
+        "keywords": "السفر إلى مصر، جولات فاخرة، فنادق القاهرة، رحلات النيل، مغامرات مصرية"
+      },
+      "navigation": {
+        "home": "الرئيسية",
+        "packages": "الباقات",
+        "build_plan": "خطط رحلتك",
+        "about": "من نحن",
+        "contact": "اتصل بنا"
+      },
+      "homepage": {
+        "hero_title": "اكتشف عجائب مصر الخالدة",
+        "hero_subtitle": "تجارب فاخرة منسقة تكشف أسرار مصر القديمة بأناقة عصرية",
+        "hero_cta": "استكشف الباقات",
+        "packages_title": "تجارب سفر منسقة",
+        "packages_subtitle": "رحلات مختارة بعناية للمسافر المميز",
+        "build_plan_title": "اصنع رحلتك المثالية",
+        "build_plan_subtitle": "خصص كل تفصيلة في مغامرتك المصرية",
+        "about_title": "صناعة رحلات استثنائية",
+        "about_text": "تأسست سكاي وارد ترافيل في عام 2024، وتختص في إنشاء تجارب فاخرة مخصصة عبر مصر. نؤمن أن كل رحلة يجب أن تكون فريدة مثل المسافر الذي يخوضها.",
+        "contact_title": "ابدأ رحلتك",
+        "contact_subtitle": "خبراء السفر لدينا جاهزون لصناعة تجربتك المصرية المثالية"
+      },
+      "about": {
+        "hero_title": "عن سكاي وارد ترافيل",
+        "hero_subtitle": "صناعة رحلات استثنائية منذ 2024",
+        "story_title": "قصتنا",
+        "story_p1": "تأسست سكاي وارد ترافيل في عام 2024 من شغف لمشاركة التراث المصري الاستثنائي مع المسافرين المميزين. نؤمن أن الرفاهية الحقيقية لا تكمن في الإفراط، بل في التنسيق الدقيق للتجارب الأصيلة والهادفة.",
+        "story_p2": "يعمل فريقنا من الخبراء المحليين ومتخصصي السفر بلا كلل لصناعة رحلات تتجاوز المألوف. نتشارك مع أفضل الفنادق والمرشدين الأكثر معرفة والتجارب الأكثر أصالة لضمان أن تكون كل لحظة من مغامرتك المصرية استثنائية.",
+        "story_p3": "من أسواق القاهرة الصاخبة إلى المعابد الهادئة على ضفاف النيل، نخلق مسارات للاكتشاف تكرم كلاً من إرث مصر القديم وتطلعاتك الشخصية للسفر.",
+        "values_title": "قيمنا",
+        "value_craftsmanship": "الحرفية",
+        "value_craftsmanship_desc": "كل رحلة مصممة بدقة مع الاهتمام بأدق التفاصيل",
+        "value_discretion": "التقدير",
+        "value_discretion_desc": "نقدم خدمة شخصية مع احترام خصوصيتك وتفضيلاتك",
+        "value_comfort": "الراحة",
+        "value_comfort_desc": "إقامة فاخرة ولوجستيات سلسة تضمن سفراً مريحاً",
+        "cta_title": "مستعد لبدء رحلتك؟",
+        "cta_subtitle": "تحدث مع متخصص السفر",
+        "cta_button": "ابدأ التخطيط على واتساب"
+      },
+      "build_plan": {
+        "hero_title": "اصنع رحلتك المصرية المثالية",
+        "hero_subtitle": "خصص كل جانب من تجربة السفر الفاخرة",
+        "hotels_title": "فنادق فاخرة",
+        "hotels_description": "إقامة مختارة بعناية تمزج الراحة مع الضيافة المصرية الأصيلة",
+        "activities_title": "تجارب فريدة",
+        "activities_description": "أنشطة منسقة تكشف كنوز مصر المخفية وثراءها الثقافي",
+        "cruises_title": "رحلات النيل",
+        "cruises_description": "سفن فاخرة تقدم رحلات حميمة على طول نهر النيل الأسطوري",
+        "restaurants_title": "رحلات الطهي",
+        "restaurants_description": "تجارب طعام استثنائية تعرض التراث الطهي الغني لمصر"
+      },
+      "contact": {
+        "hero_title": "تواصل مع سكاي وارد",
+        "hero_subtitle": "متخصصو السفر لدينا جاهزون لصناعة تجربتك المصرية المثالية",
+        "phone_label": "الهاتف",
+        "whatsapp_label": "واتساب",
+        "email_label": "البريد الإلكتروني",
+        "office_label": "المكتب",
+        "office_address": "القاهرة، مصر",
+        "cta_primary": "ابدأ التخطيط على واتساب",
+        "cta_secondary": "تواصل عبر واتساب"
+      },
+      "common": {
+        "view_details": "عرض التفاصيل",
+        "book_now": "احجز الآن",
+        "learn_more": "اعرف المزيد",
+        "close": "إغلاق",
+        "book_whatsapp": "احجز عبر واتساب",
+        "view_booking": "عرض على بوكينغ",
+        "inclusions": "المشمول",
+        "exclusions": "غير المشمول",
+        "features": "المميزات",
+        "location": "الموقع"
+      }
+    },
+    "gr": {
+      "meta": {
+        "title": "Skyward Travel - Πολυτελή Ταξίδια στην Αίγυπτο",
+        "description": "Ανακαλύψτε τα θαύματα της Αιγύπτου με την Skyward Travel. Πολυτελή πακέτα, επιμελημένες εμπειρίες και εξατομικευμένη εξυπηρέτηση από το 2024.",
+        "keywords": "ταξίδια Αίγυπτος, πολυτελείς περιηγήσεις, ξενοδοχεία Κάιρο, κρουαζιέρες Νείλος, αιγυπτιακές περιπέτειες"
+      },
+      "navigation": {
+        "home": "Αρχική",
+        "packages": "Πακέτα",
+        "build_plan": "Σχεδιάστε το Ταξίδι σας",
+        "about": "Σχετικά με εμάς",
+        "contact": "Επικοινωνία"
+      },
+      "homepage": {
+        "hero_title": "Ανακαλύψτε τα Αιώνια Θαύματα της Αιγύπτου",
+        "hero_subtitle": "Επιμελημένες πολυτελείς εμπειρίες που αποκαλύπτουν τα μυστήρια της αρχαίας Αιγύπτου με σύγχρονη κομψότητα",
+        "hero_cta": "Εξερευνήστε τα Πακέτα",
+        "packages_title": "Επιμελημένες Ταξιδιωτικές Εμπειρίες",
+        "packages_subtitle": "Προσεκτικά επιλεγμένα ταξίδια σχεδιασμένα για τον απαιτητικό ταξιδιώτη",
+        "build_plan_title": "Δημιουργήστε το Τέλειο Ταξίδι σας",
+        "build_plan_subtitle": "Προσαρμόστε κάθε λεπτομέρεια της αιγυπτιακής σας περιπέτειας",
+        "about_title": "Δημιουργώντας Εξαιρετικά Ταξίδια",
+        "about_text": "Ιδρύθηκε το 2024, η Skyward Travel ειδικεύεται στη δημιουργία προσαρμοσμένων πολυτελών εμπειριών σε όλη την Αίγυπτο. Πιστεύουμε ότι κάθε ταξίδι πρέπει να είναι τόσο μοναδικό όσο ο ταξιδιώτης που το αναλαμβάνει.",
+        "contact_title": "Ξεκινήστε το Ταξίδι σας",
+        "contact_subtitle": "Οι ειδικοί ταξιδιών μας είναι έτοιμοι να δημιουργήσουν την τέλεια αιγυπτιακή σας εμπειρία"
+      },
+      "about": {
+        "hero_title": "Σχετικά με την Skyward Travel",
+        "hero_subtitle": "Δημιουργώντας εξαιρετικά ταξίδια από το 2024",
+        "story_title": "Η Ιστορία μας",
+        "story_p1": "Ιδρύθηκε το 2024, η Skyward Travel προέκυψε από το πάθος για τη μοιρασμό της εξαιρετικής κληρονομιάς της Αιγύπτου με απαιτητικούς ταξιδιώτες. Πιστεύουμε ότι η αληθινή πολυτέλεια δεν βρίσκεται στην υπερβολή, αλλά στην προσεκτική επιμέλεια αυθεντικών, σημαντικών εμπειριών.",
+        "story_p2": "Η ομάδα μας από τοπικούς ειδικούς και ειδικούς ταξιδιών εργάζεται ακούραστα για να δημιουργήσει ταξίδια που ξεπερνούν το συνηθισμένο. Συνεργαζόμαστε με τα καλύτερα ξενοδοχεία, τους πιο γνώστες οδηγούς και τις πιο αυθεντικές εμπειρίες για να διασφαλίσουμε ότι κάθε στιγμή της αιγυπτιακής σας περιπέτειας είναι εξαιρετική.",
+        "story_p3": "Από τα πολυσύχναστα σουκ του Καΐρου μέχρι τους γαλήνιους ναούς κατά μήκος του Νείλου, δημιουργούμε μονοπάτια ανακάλυψης που τιμούν τόσο την αρχαία κληρονομιά της Αιγύπτου όσο και τις προσωπικές σας ταξιδιωτικές φιλοδοξίες.",
+        "values_title": "Οι Αξίες μας",
+        "value_craftsmanship": "Τεχνική Δεξιότητα",
+        "value_craftsmanship_desc": "Κάθε ταξίδι σχεδιάζεται σχολαστικά με προσοχή στις λεπτότερες λεπτομέρειες",
+        "value_discretion": "Διακριτικότητα",
+        "value_discretion_desc": "Παρέχουμε εξατομικευμένη εξυπηρέτηση σεβόμενοι την ιδιωτικότητα και τις προτιμήσεις σας",
+        "value_comfort": "Άνεση",
+        "value_comfort_desc": "Πολυτελής διαμονή και απρόσκοπτη logistics εξασφαλίζουν αβίαστο ταξίδι",
+        "cta_title": "Έτοιμοι να Ξεκινήσετε το Ταξίδι σας;",
+        "cta_subtitle": "Μιλήστε με έναν Ειδικό Ταξιδιών",
+        "cta_button": "Ξεκινήστε τον Σχεδιασμό στο WhatsApp"
+      },
+      "build_plan": {
+        "hero_title": "Δημιουργήστε το Τέλειο Αιγυπτιακό σας Ταξίδι",
+        "hero_subtitle": "Προσαρμόστε κάθε πτυχή της πολυτελούς ταξιδιωτικής σας εμπειρίας",
+        "hotels_title": "Πολυτελή Ξενοδοχεία",
+        "hotels_description": "Προσεκτικά επιλεγμένα καταλύματα που συνδυάζουν την άνεση με την αυθεντική αιγυπτιακή φιλοξενία",
+        "activities_title": "Μοναδικές Εμπειρίες",
+        "activities_description": "Επιμελημένες δραστηριότητες που αποκαλύπτουν τους κρυμμένους θησαυρούς και τον πολιτιστικό πλούτο της Αιγύπτου",
+        "cruises_title": "Κρουαζιέρες στον Νείλο",
+        "cruises_description": "Πολυτελή σκάφη που προσφέρουν οικείες διαδρομές κατά μήκος του θρυλικού Νείλου",
+        "restaurants_title": "Γαστρονομικά Ταξίδια",
+        "restaurants_description": "Εξαιρετικές γαστρονομικές εμπειρίες που παρουσιάζουν την πλούσια γαστρονομική κληρονομιά της Αιγύπτου"
+      },
+      "contact": {
+        "hero_title": "Επικοινωνήστε με την Skyward",
+        "hero_subtitle": "Οι ειδικοί ταξιδιών μας είναι έτοιμοι να δημιουργήσουν την τέλεια αιγυπτιακή σας εμπειρία",
+        "phone_label": "Τηλέφωνο",
+        "whatsapp_label": "WhatsApp",
+        "email_label": "Email",
+        "office_label": "Γραφείο",
+        "office_address": "Κάιρο, Αίγυπτος",
+        "cta_primary": "Ξεκινήστε τον Σχεδιασμό στο WhatsApp",
+        "cta_secondary": "Συνδεθείτε στο WhatsApp"
+      },
+      "common": {
+        "view_details": "Δείτε Λεπτομέρειες",
+        "book_now": "Κλείστε Τώρα",
+        "learn_more": "Μάθετε Περισσότερα",
+        "close": "Κλείσιμο",
+        "book_whatsapp": "Κλείστε στο WhatsApp",
+        "view_booking": "Δείτε στο Booking.com",
+        "inclusions": "Περιλαμβάνονται",
+        "exclusions": "Δεν Περιλαμβάνονται",
+        "features": "Χαρακτηριστικά",
+        "location": "Τοποθεσία"
+      }
+    }
+  }
+}

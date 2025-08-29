@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities - Skyward Travel</title>
+    <meta name="description" content="Discover amazing activities and experiences in Egypt with Skyward Travel. From ancient wonders to modern adventures.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <a href="index.html" class="logo">
+                        <img src="./image/logo.png" alt="Skyward Travel" class="logo-img">
+                        <span class="logo-text">Skyward Travel</span>
+                    </a>
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link" data-translate="nav-home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="packages.html" class="nav-link" data-translate="nav-packages">Packages</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link" data-translate="nav-about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="index.html#get-in-touch" class="nav-link" data-translate="nav-contact">Contact</a>
+                        </li>
+                        <li class="nav-item mobile-language-switcher">
+                            <div class="mobile-lang-container">
+                                <span class="mobile-lang-label" data-translate="Language">Language</span>
+                                <div class="mobile-lang-buttons">
+                                    <button class="lang-btn mobile-lang-btn active" data-lang="en">English</button>
+                                    <button class="lang-btn mobile-lang-btn" data-lang="ar">العربية</button>
+                                    <button class="lang-btn mobile-lang-btn" data-lang="gr">Ελληνικά</button>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="language-switcher" aria-label="Language switcher">
+                        <button class="lang-btn active" data-lang="en">EN</button>
+                        <button class="lang-btn" data-lang="ar">AR</button>
+                        <button class="lang-btn" data-lang="gr">GR</button>
+                    </div>
+                </div>
+                
+                <div class="nav-toggle" id="navToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Category Hero Section -->
+    <section class="category-hero">
+        <div class="category-hero-image">
+            <img src="./image/egypt-nile.jpg" alt="Amazing Activities" loading="eager">
+            <div class="category-hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="category-hero-content">
+                <h1 data-translate="activities-category-title">Amazing Activities</h1>
+                <p data-translate="activities-category-subtitle">Discover unforgettable experiences and adventures across Egypt</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Grid -->
+    <section class="category-items">
+        <div class="container">
+            <div class="items-grid">
+                <div class="item-card" data-aos="fade-up">
+                    <div class="item-image">
+                        <img src="./image/egypt-nile.jpg" alt="Nile River Cruise" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="activity-nile-cruise-title">Nile River Cruise</h3>
+                        <p data-translate="activity-nile-cruise-desc">Sail along the legendary Nile River and witness ancient temples and monuments from the water.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openActivityDetail('nile-cruise')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="item-image">
+                        <img src="./image/2 luxor.jpg" alt="Pyramid Tour" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="activity-pyramid-tour-title">Pyramid Tour</h3>
+                        <p data-translate="activity-pyramid-tour-desc">Explore the Great Pyramids of Giza and uncover the mysteries of ancient Egypt.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openActivityDetail('pyramid-tour')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="item-image">
+                        <img src="./image/egypt-nile.jpg" alt="Desert Safari" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="activity-desert-safari-title">Desert Safari</h3>
+                        <p data-translate="activity-desert-safari-desc">Experience the magic of the Egyptian desert with camel rides and Bedouin culture.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openActivityDetail('desert-safari')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="item-image">
+                        <img src="./image/2 luxor.jpg" alt="Temple Exploration" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="activity-temple-exploration-title">Temple Exploration</h3>
+                        <p data-translate="activity-temple-exploration-desc">Discover the magnificent temples of Luxor and Karnak with expert guides.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openActivityDetail('temple-exploration')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="item-image">
+                        <img src="./image/egypt-nile.jpg" alt="Red Sea Diving" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="activity-red-sea-diving-title">Red Sea Diving</h3>
+                        <p data-translate="activity-red-sea-diving-desc">Dive into the crystal-clear waters of the Red Sea and explore vibrant coral reefs.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openActivityDetail('red-sea-diving')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="item-image">
+                        <img src="./image/2 luxor.jpg" alt="Cultural Tours" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="activity-cultural-tours-title">Cultural Tours</h3>
+                        <p data-translate="activity-cultural-tours-desc">Immerse yourself in Egyptian culture through local markets, museums, and traditions.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openActivityDetail('cultural-tours')">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activity Detail Modal -->
+    <div id="activityDetailModal" class="detail-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeActivityDetail()">&times;</span>
+            
+            <!-- Activity Detail Hero -->
+            <div class="detail-hero">
+                <img id="detailActivityHeroImage" src="" alt="" loading="lazy">
+                <div class="detail-hero-overlay"></div>
+                <div class="detail-hero-content">
+                    <h2 id="detailActivityName"></h2>
+                </div>
+            </div>
+            
+            <!-- Activity Detail Content -->
+            <div class="detail-content">
+                <div class="detail-description">
+                    <h3 data-translate="activity-about-title">About This Activity</h3>
+                    <p id="detailActivityDescription"></p>
+                </div>
+                
+                <div class="detail-gallery">
+                    <h3 data-translate="activity-gallery-title">Gallery</h3>
+                    <div id="detailActivityGallery" class="gallery-grid"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Logo and Description -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="Skyward Travel" class="logo-img">
+                        <span class="logo-text">Skyward Travel</span>
+                    </div>
+                    <p class="footer-description" data-translate="Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.">Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.</p>
+                    <div class="footer-whatsapp">
+                        <a href="#" class="btn btn-whatsapp" onclick="openWhatsApp()" data-translate="Contact on WhatsApp">Contact on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Footer Navigation -->
+                <div class="footer-nav">
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Explore">Explore</h4>
+                        <ul>
+                            <li><a href="index.html" data-translate="Home">Home</a></li>
+                            <li><a href="packages.html" data-translate="Packages">Packages</a></li>
+
+                            <li><a href="about.html" data-translate="About">About</a></li>
+                            <li><a href="index.html#get-in-touch" data-translate="Contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Services">Services</h4>
+                        <ul>
+                            <li><a href="activities.html" data-translate="Activities">Activities</a></li>
+                            <li><a href="cruises.html" data-translate="Cruises">Cruises</a></li>
+                            <li><a href="restaurants.html" data-translate="Restaurants">Restaurants</a></li>
+                            <li><a href="hotel-detail.html" data-translate="Hotels">Hotels</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Contact Info">Contact Info</h4>
+                        <ul>
+                            <li><span data-translate="Phone">Phone</span>: +20 123 456 7890</li>
+                            <li><span data-translate="Email">Email</span>: info@skywardtravel.com</li>
+                            <li><span data-translate="Location">Location</span>: <span data-translate="Cairo, Egypt">Cairo, Egypt</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright" data-translate="© 2024 Skyward Travel. All rights reserved.">© 2024 Skyward Travel. All rights reserved.</p>
+                    <div class="footer-language">
+                        <span data-translate="Language">Language</span>:
+                        <button class="lang-btn footer-lang-btn" data-lang="en">English</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="ar">العربية</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="gr">Ελληνικά</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script src="multilingual.js"></script>
+</body>
+</html>

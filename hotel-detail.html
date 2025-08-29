@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="hotel-detail-title">Hotel Details - Skyward Travel</title>
+    <meta name="description" data-translate="hotel-detail-description" content="Discover luxury accommodations with Skyward Travel. Premium hotels with world-class amenities and exceptional service.">
+    <meta name="keywords" content="luxury hotels, Egypt hotels, premium accommodation, Skyward Travel">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" data-translate="hotel-detail-title" content="Hotel Details - Skyward Travel">
+    <meta property="og:description" data-translate="hotel-detail-description" content="Discover luxury accommodations with Skyward Travel.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./images/hotel-hero.jpg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="./images/hotel-hero.jpg">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="assets/logos/logo.png" alt="Skyward Travel Logo" class="logo">
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link" data-translate="Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="packages.html" class="nav-link" data-translate="Packages">Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="build-your-plan.html" class="nav-link active" data-translate="Build Your Plan">Build Your Plan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#about" class="nav-link" data-translate="About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#get-in-touch" class="nav-link" data-translate="Contact">Contact</a>
+                    </li>
+                    <li class="nav-item mobile-language-switcher">
+                        <div class="mobile-lang-container">
+                            <span class="mobile-lang-label" data-translate="Language">Language</span>
+                            <div class="mobile-lang-buttons">
+                                <button class="lang-btn mobile-lang-btn active" data-lang="en">English</button>
+                                <button class="lang-btn mobile-lang-btn" data-lang="ar">العربية</button>
+                                <button class="lang-btn mobile-lang-btn" data-lang="gr">Ελληνικά</button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                <div class="language-switcher" aria-label="Language switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ar">AR</button>
+                    <button class="lang-btn" data-lang="gr">GR</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Category Hero Section -->
+    <section class="category-hero">
+        <div class="category-hero-image">
+            <img src="./image/2 luxor.jpg" alt="Luxury Hotels" loading="eager">
+            <div class="category-hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="category-hero-content">
+                <h1 data-translate="hotels-category-title">Luxury Hotels</h1>
+                <p data-translate="hotels-category-subtitle">Experience unparalleled comfort in Egypt's finest accommodations</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotels Grid -->
+    <section class="category-items">
+        <div class="container">
+            <div class="items-grid">
+                <div class="item-card" data-aos="fade-up">
+                    <div class="item-image">
+                        <img src="./hotels/Cairo Marriott Hotel/500324116.jpg" alt="Cairo Marriott Hotel" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="hotel-cairo-marriott-title">Cairo Marriott Hotel & Omar Khayyam Casino</h3>
+                        <p data-translate="hotel-cairo-marriott-desc">Luxury on the Nile with panoramic views, world-class amenities, and casino entertainment in the heart of Cairo.</p>
+                        <a href="cairo-marriott-hotel.html" class="btn btn-primary" data-translate="view-details">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="item-image">
+                        <img src="./hotels/Crowne Plaza/332189529.jpg" alt="Crowne Plaza West Cairo Arkan" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="hotel-crowne-plaza-title">Crowne Plaza West Cairo Arkan</h3>
+                        <p data-translate="hotel-crowne-plaza-desc">5-star modern elegance with rooftop pool, spa, and exceptional service in Egypt's vibrant capital city.</p>
+                        <a href="crowne-plaza-hotel.html" class="btn btn-primary" data-translate="view-details">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="item-image">
+                        <img src="./hotels/Hotel Flamenco Cairo/1.jpg" alt="Hotel Flamenco Cairo" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="hotel-flamenco-title">Hotel Flamenco Cairo</h3>
+                        <p data-translate="hotel-flamenco-desc">Boutique luxury on Zamalek Island with authentic Egyptian charm, Nile views, and personalized hospitality.</p>
+                        <a href="hotel-flamenco-cairo.html" class="btn btn-primary" data-translate="view-details">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="item-image">
+                        <img src="./hotels/Ramses Hilton Hotel/473630362.jpg" alt="Ramses Hilton Hotel" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="hotel-ramses-hilton-title">Ramses Hilton Hotel & Casino</h3>
+                        <p data-translate="hotel-ramses-hilton-desc">Iconic luxury hotel offering stunning Nile views, premium accommodations, and casino entertainment.</p>
+                        <a href="ramses-hilton-hotel.html" class="btn btn-primary" data-translate="view-details">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="item-image">
+                        <img src="./hotels/Sofitel Cairo Nile El Gezirah/sofitel-1.jpg" alt="Sofitel Cairo Nile El Gezirah" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="hotel-sofitel-title">Sofitel Cairo Nile El Gezirah</h3>
+                        <p data-translate="hotel-sofitel-desc">5-star French elegance with private Nile promenade, infinity pool, and luxury spa facilities.</p>
+                        <a href="sofitel-cairo-nile-el-gezirah.html" class="btn btn-primary" data-translate="view-details">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="item-image">
+                        <img src="./hotels/Steigenberger Pyramids Cairo/steigenberger-1.jpg" alt="Steigenberger Pyramids Cairo" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="hotel-steigenberger-title">Steigenberger Pyramids Cairo</h3>
+                        <p data-translate="hotel-steigenberger-desc">5-star luxury resort with direct views of the Great Pyramids of Giza and world-class amenities.</p>
+                        <a href="steigenberger-pyramids-cairo.html" class="btn btn-primary" data-translate="view-details">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Logo and Description -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="Skyward Travel" class="logo-img">
+                        <span class="logo-text">Skyward Travel</span>
+                    </div>
+                    <p class="footer-description" data-translate="Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.">Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.</p>
+                    <div class="footer-whatsapp">
+                        <a href="#" class="btn btn-whatsapp" onclick="openWhatsApp()" data-translate="Contact on WhatsApp">Contact on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Footer Navigation -->
+                <div class="footer-nav">
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Explore">Explore</h4>
+                        <ul>
+                            <li><a href="index.html" data-translate="Home">Home</a></li>
+                            <li><a href="packages.html" data-translate="Packages">Packages</a></li>
+
+                            <li><a href="about.html" data-translate="About">About</a></li>
+                            <li><a href="index.html#get-in-touch" data-translate="Contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Services">Services</h4>
+                        <ul>
+                            <li><a href="activities.html" data-translate="Activities">Activities</a></li>
+                            <li><a href="cruises.html" data-translate="Cruises">Cruises</a></li>
+                            <li><a href="restaurants.html" data-translate="Restaurants">Restaurants</a></li>
+                            <li><a href="hotel-detail.html" data-translate="Hotels">Hotels</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Contact Info">Contact Info</h4>
+                        <ul>
+                            <li><span data-translate="Phone">Phone</span>: +20 123 456 7890</li>
+                            <li><span data-translate="Email">Email</span>: info@skywardtravel.com</li>
+                            <li><span data-translate="Location">Location</span>: <span data-translate="Cairo, Egypt">Cairo, Egypt</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright" data-translate="© 2024 Skyward Travel. All rights reserved.">© 2024 Skyward Travel. All rights reserved.</p>
+                    <div class="footer-language">
+                        <span data-translate="Language">Language</span>:
+                        <button class="lang-btn footer-lang-btn" data-lang="en">English</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="ar">العربية</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="gr">Ελληνικά</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="multilingual.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        
+        // Hotel image configurations
+        const hotelImageConfigs = {
+            'Cairo Marriott Hotel': {
+                folder: './hotels/Cairo Marriott Hotel/',
+                images: ['500324116.jpg', '500324117.jpg', '500324118.jpg', '500324119.jpg', '500324120.jpg', '500324121.jpg', '500324122.jpg', '500324123.jpg', '500324124.jpg', '500324125.jpg']
+            },
+            'Crowne Plaza': {
+                folder: './hotels/Crowne Plaza/',
+                images: ['332189529.jpg', '338229759.jpg', '338230006.jpg', '338230159.jpg', '338230271.jpg', '338231062.jpg', '338231076.jpg', '338231109.jpg', '338231131.jpg', '338244251.jpg']
+            },
+            'Hotel Flamenco Cairo': {
+                folder: './hotels/Hotel Flamenco Cairo/',
+                images: ['1.jpg', '154744775.jpg', '156341089.jpg', '188804475.jpg', '201958889.jpg', '201959166.jpg', '201960096.jpg', '202313692.jpg', '202320706.jpg', '210099597.jpg']
+            },
+            'Ramses Hilton Hotel': {
+                folder: './hotels/Ramses Hilton Hotel/',
+                images: ['473630362.jpg', '489438751.jpg', '489438807.jpg', '489438816.jpg', '489438823.jpg', '489438856.jpg', '489438902.jpg', '489438912.jpg', '489438926.jpg', '489438937.jpg']
+            },
+            'Sofitel Cairo Nile El Gezirah': {
+                folder: './hotels/Sofitel Cairo Nile El Gezirah/',
+                images: ['sofitel-1.jpg', 'sofitel-2.jpg', 'sofitel-3.jpg', 'sofitel-4.jpg', 'sofitel-5.jpg']
+            },
+            'Steigenberger Pyramids Cairo': {
+                folder: './hotels/Steigenberger Pyramids Cairo/',
+                images: ['276806540.jpg.jpeg', 'steigenberger-1.jpg', 'steigenberger-2.jpg', 'steigenberger-3.jpg', 'steigenberger-4.jpg']
+            }
+        };
+        
+        // Function to get random image for a hotel
+        function getRandomHotelImage(hotelName) {
+            const config = hotelImageConfigs[hotelName];
+            if (!config) return null;
+            
+            const randomIndex = Math.floor(Math.random() * config.images.length);
+            return config.folder + config.images[randomIndex];
+        }
+        
+        // Load random images for hotel cards
+        function loadRandomHotelImages() {
+            const hotelCards = document.querySelectorAll('.item-card');
+            
+            hotelCards.forEach((card, index) => {
+                const img = card.querySelector('.item-image img');
+                const altText = img.alt;
+                
+                let hotelName = '';
+                if (altText.includes('Cairo Marriott')) hotelName = 'Cairo Marriott Hotel';
+                else if (altText.includes('Crowne Plaza')) hotelName = 'Crowne Plaza';
+                else if (altText.includes('Flamenco')) hotelName = 'Hotel Flamenco Cairo';
+                else if (altText.includes('Ramses Hilton')) hotelName = 'Ramses Hilton Hotel';
+                else if (altText.includes('Sofitel')) hotelName = 'Sofitel Cairo Nile El Gezirah';
+                else if (altText.includes('Steigenberger')) hotelName = 'Steigenberger Pyramids Cairo';
+                
+                if (hotelName) {
+                    const randomImage = getRandomHotelImage(hotelName);
+                    if (randomImage) {
+                        img.src = randomImage;
+                    }
+                }
+            });
+        }
+        
+        // Load random images when page loads
+        document.addEventListener('DOMContentLoaded', loadRandomHotelImages);
+    </script>
+
+</body>
+</html>

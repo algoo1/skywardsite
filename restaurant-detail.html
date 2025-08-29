@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="restaurant-detail-title">Restaurant Details - Skyward Travel</title>
+    <meta name="description" data-translate="restaurant-detail-description" content="Discover exceptional dining experiences in Egypt with Skyward Travel. Premium restaurants with authentic cuisine and elegant ambiance.">
+    <meta name="keywords" content="Egypt restaurants, fine dining, authentic cuisine, luxury dining, Skyward Travel">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" data-translate="restaurant-detail-title" content="Restaurant Details - Skyward Travel">
+    <meta property="og:description" data-translate="restaurant-detail-description" content="Discover exceptional dining experiences in Egypt with Skyward Travel.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./images/restaurant-hero.jpg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="./images/restaurant-hero.jpg">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="assets/logos/logo.png" alt="Skyward Travel Logo" class="logo">
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link" data-translate="Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="packages.html" class="nav-link" data-translate="Packages">Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="build-your-plan.html" class="nav-link" data-translate="Build Your Plan">Build Your Plan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#about" class="nav-link" data-translate="About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#get-in-touch" class="nav-link" data-translate="Contact">Contact</a>
+                    </li>
+                    <li class="nav-item mobile-language-switcher">
+                        <div class="mobile-lang-container">
+                            <span class="mobile-lang-label" data-translate="Language">Language</span>
+                            <div class="mobile-lang-buttons">
+                                <button class="lang-btn mobile-lang-btn active" data-lang="en">English</button>
+                                <button class="lang-btn mobile-lang-btn" data-lang="ar">العربية</button>
+                                <button class="lang-btn mobile-lang-btn" data-lang="gr">Ελληνικά</button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                <div class="language-switcher" aria-label="Language switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ar">AR</button>
+                    <button class="lang-btn" data-lang="gr">GR</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Restaurant Hero Section -->
+    <section class="restaurant-hero">
+        <div class="restaurant-hero-image">
+            <img id="restaurantHeroImage" src="./images/nile-terrace-restaurant.jpg" alt="Restaurant" loading="eager">
+            <div class="restaurant-hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="restaurant-hero-content">
+                <div class="restaurant-category" id="restaurantCategory" data-translate="restaurant-category">Fine Dining</div>
+                <h1 id="restaurantName" data-translate="restaurant-name">Nile Terrace Restaurant</h1>
+                <p id="restaurantLocation" data-translate="restaurant-location">Cairo, Egypt</p>
+                <div class="restaurant-highlights">
+                    <span class="highlight" data-translate="restaurant-cuisine">Egyptian & International</span>
+                    <span class="highlight" data-translate="restaurant-view">Nile Views</span>
+                    <span class="highlight" data-translate="restaurant-atmosphere">Elegant Atmosphere</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Details -->
+    <section class="restaurant-details">
+        <div class="container">
+            <div class="restaurant-content">
+                <div class="restaurant-main">
+                    <!-- Restaurant Description -->
+                    <div class="restaurant-section">
+                        <h2 data-translate="restaurant-description-title">About the Restaurant</h2>
+                        <p id="restaurantDescription" data-translate="restaurant-description-text">Experience the finest in Egyptian and international cuisine at our elegant Nile-side restaurant. With panoramic views of the legendary river and an atmosphere of refined sophistication, this culinary destination offers an unforgettable dining experience that celebrates both traditional flavors and contemporary culinary artistry.</p>
+                        
+                        <p data-translate="restaurant-description-text2">Our expert chefs craft each dish using the freshest local ingredients, creating a menu that honors Egypt's rich culinary heritage while embracing international influences. From traditional mezze to innovative fusion creations, every meal is a journey through taste and culture.</p>
+                    </div>
+
+    <!-- Restaurant Gallery -->
+                    <div class="restaurant-section">
+                        <h2 data-translate="restaurant-gallery-title">Restaurant Gallery</h2>
+                        <div class="restaurant-gallery" id="restaurantGallery">
+                            <div class="gallery-item">
+                                <img src="./images/nile-terrace-restaurant.jpg" alt="Restaurant Exterior" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/restaurant-interior.jpg" alt="Elegant Interior" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/restaurant-terrace.jpg" alt="Nile Terrace" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/restaurant-cuisine.jpg" alt="Signature Dishes" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/restaurant-bar.jpg" alt="Bar Area" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/restaurant-sunset.jpg" alt="Sunset Dining" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Highlights -->
+                    <div class="restaurant-section">
+                        <h2 data-translate="restaurant-menu-title">Menu Highlights</h2>
+                        <div class="menu-categories">
+                            <div class="menu-category">
+                                <h3 data-translate="menu-appetizers">Appetizers</h3>
+                                <div class="menu-items">
+                                    <div class="menu-item">
+                                        <h4 data-translate="appetizer-1-name">Traditional Mezze Platter</h4>
+                                        <p data-translate="appetizer-1-desc">Selection of hummus, baba ganoush, tabbouleh, and fresh vegetables</p>
+                                    </div>
+                                    <div class="menu-item">
+                                        <h4 data-translate="appetizer-2-name">Nile River Prawns</h4>
+                                        <p data-translate="appetizer-2-desc">Grilled prawns with garlic, herbs, and lemon butter</p>
+                                    </div>
+                                    <div class="menu-item">
+                                        <h4 data-translate="appetizer-3-name">Egyptian Cheese Sambousek</h4>
+                                        <p data-translate="appetizer-3-desc">Crispy pastries filled with local cheese and herbs</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="menu-category">
+                                <h3 data-translate="menu-mains">Main Courses</h3>
+                                <div class="menu-items">
+                                    <div class="menu-item">
+                                        <h4 data-translate="main-1-name">Slow-Cooked Lamb Ouzi</h4>
+                                        <p data-translate="main-1-desc">Traditional Egyptian lamb with aromatic rice and almonds</p>
+                                    </div>
+                                    <div class="menu-item">
+                                        <h4 data-translate="main-2-name">Grilled Red Sea Fish</h4>
+                                        <p data-translate="main-2-desc">Fresh catch of the day with tahini sauce and grilled vegetables</p>
+                                    </div>
+                                    <div class="menu-item">
+                                        <h4 data-translate="main-3-name">Stuffed Pigeon (Hamam Mahshi)</h4>
+                                        <p data-translate="main-3-desc">Traditional Egyptian delicacy stuffed with rice and herbs</p>
+                                    </div>
+                                    <div class="menu-item">
+                                        <h4 data-translate="main-4-name">Vegetarian Moussaka</h4>
+                                        <p data-translate="main-4-desc">Layers of eggplant, tomatoes, and béchamel sauce</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="menu-category">
+                                <h3 data-translate="menu-desserts">Desserts</h3>
+                                <div class="menu-items">
+                                    <div class="menu-item">
+                                        <h4 data-translate="dessert-1-name">Om Ali</h4>
+                                        <p data-translate="dessert-1-desc">Traditional Egyptian bread pudding with nuts and raisins</p>
+                                    </div>
+                                    <div class="menu-item">
+                                        <h4 data-translate="dessert-2-name">Baklava Selection</h4>
+                                        <p data-translate="dessert-2-desc">Assorted honey-sweetened pastries with pistachios</p>
+                                    </div>
+                                    <div class="menu-item">
+                                        <h4 data-translate="dessert-3-name">Rose Water Panna Cotta</h4>
+                                        <p data-translate="dessert-3-desc">Silky smooth dessert with Middle Eastern flavors</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="menu-category">
+                                <h3 data-translate="menu-beverages">Beverages</h3>
+                                <div class="menu-items">
+                                    <div class="menu-item">
+                                        <h4 data-translate="beverage-1-name">Fresh Mint Tea</h4>
+                                        <p data-translate="beverage-1-desc">Traditional Egyptian tea with fresh mint leaves</p>
+                                    </div>
+                                    <div class="menu-item">
+                                        <h4 data-translate="beverage-2-name">Turkish Coffee</h4>
+                                        <p data-translate="beverage-2-desc">Rich, aromatic coffee served in traditional style</p>
+                                    </div>
+                                    <div class="menu-item">
+                                        <h4 data-translate="beverage-3-name">Fresh Fruit Juices</h4>
+                                        <p data-translate="beverage-3-desc">Mango, guava, and seasonal Egyptian fruits</p>
+                                    </div>
+                                    <div class="menu-item">
+                                        <h4 data-translate="beverage-4-name">Wine Selection</h4>
+                                        <p data-translate="beverage-4-desc">Curated selection of local and international wines</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Restaurant Features -->
+                    <div class="restaurant-section">
+                        <h2 data-translate="restaurant-features-title">Restaurant Features</h2>
+                        <div class="features-grid">
+                            <div class="feature-category">
+                                <h3 data-translate="features-dining">Dining Experience</h3>
+                                <ul>
+                                    <li data-translate="feature-views">Panoramic Nile views</li>
+                                    <li data-translate="feature-terrace">Outdoor terrace seating</li>
+                                    <li data-translate="feature-interior">Elegant interior design</li>
+                                    <li data-translate="feature-atmosphere">Romantic atmosphere</li>
+                                    <li data-translate="feature-music">Live traditional music</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="feature-category">
+                                <h3 data-translate="features-cuisine">Cuisine & Service</h3>
+                                <ul>
+                                    <li data-translate="feature-chef">Expert Egyptian chefs</li>
+                                    <li data-translate="feature-ingredients">Fresh local ingredients</li>
+                                    <li data-translate="feature-authentic">Authentic recipes</li>
+                                    <li data-translate="feature-international">International options</li>
+                                    <li data-translate="feature-service">Personalized service</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="feature-category">
+                                <h3 data-translate="features-amenities">Amenities</h3>
+                                <ul>
+                                    <li data-translate="feature-parking">Valet parking</li>
+                                    <li data-translate="feature-wifi">Complimentary WiFi</li>
+                                    <li data-translate="feature-ac">Climate controlled</li>
+                                    <li data-translate="feature-accessible">Wheelchair accessible</li>
+                                    <li data-translate="feature-events">Private dining rooms</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="feature-category">
+                                <h3 data-translate="features-specialties">Specialties</h3>
+                                <ul>
+                                    <li data-translate="feature-halal">Halal certified</li>
+                                    <li data-translate="feature-vegetarian">Vegetarian options</li>
+                                    <li data-translate="feature-dietary">Dietary accommodations</li>
+                                    <li data-translate="feature-seasonal">Seasonal menus</li>
+                                    <li data-translate="feature-wine">Wine pairing</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant Sidebar -->
+                <div class="restaurant-sidebar">
+                    <!-- Quick Info -->
+                    <div class="sidebar-card">
+                        <h3 data-translate="restaurant-quick-info">Restaurant Information</h3>
+                        <div class="info-item">
+                            <span data-translate="restaurant-cuisine-label">Cuisine:</span>
+                            <span data-translate="restaurant-cuisine-value">Egyptian & International</span>
+                        </div>
+                        <div class="info-item">
+                            <span data-translate="restaurant-location-label">Location:</span>
+                            <span data-translate="restaurant-location-value">Cairo, Egypt</span>
+                        </div>
+                        <div class="info-item">
+                            <span data-translate="restaurant-atmosphere-label">Atmosphere:</span>
+                            <span data-translate="restaurant-atmosphere-value">Fine Dining</span>
+                        </div>
+                        <div class="info-item">
+                            <span data-translate="restaurant-view-label">View:</span>
+                            <span data-translate="restaurant-view-value">Nile River</span>
+                        </div>
+                    </div>
+
+                    <!-- Operating Hours -->
+                    <div class="sidebar-card">
+                        <h3 data-translate="restaurant-hours-title">Operating Hours</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span data-translate="hours-lunch">Lunch:</span>
+                                <span data-translate="hours-lunch-time">12:00 PM - 4:00 PM</span>
+                            </div>
+                            <div class="hours-item">
+                                <span data-translate="hours-dinner">Dinner:</span>
+                                <span data-translate="hours-dinner-time">6:00 PM - 11:00 PM</span>
+                            </div>
+                            <div class="hours-item">
+                                <span data-translate="hours-days">Days:</span>
+                                <span data-translate="hours-days-value">Daily</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reservation CTA -->
+                    <div class="sidebar-card cta-card">
+                        <h3 data-translate="restaurant-reservation-title">Make a Reservation</h3>
+                        <p data-translate="restaurant-reservation-text">Experience exceptional dining with stunning Nile views.</p>
+                        <a href="https://wa.me/1234567890?text=I'd like to make a reservation at Nile Terrace Restaurant" class="btn btn-whatsapp" target="_blank">
+                            <span data-translate="reserve-whatsapp">Reserve on WhatsApp</span>
+                        </a>
+                        <div class="contact-options">
+                            <p data-translate="restaurant-contact-text">Questions about dining?</p>
+                            <a href="index.html#get-in-touch" class="btn btn-secondary" data-translate="contact-us">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Restaurants -->
+    <section class="related-restaurants">
+        <div class="container">
+            <h2 data-translate="related-restaurants-title">Other Dining Experiences</h2>
+            <div class="restaurants-grid">
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="./images/rooftop-cairo.jpg" alt="Rooftop Cairo" loading="lazy">
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-category" data-translate="rooftop-category">Rooftop Dining</div>
+                        <h3 data-translate="rooftop-cairo-title">Cairo Sky Lounge</h3>
+                        <p data-translate="rooftop-cairo-desc">Panoramic city views and modern cuisine</p>
+                        <a href="restaurant-detail.html?restaurant=rooftop-cairo" class="btn btn-secondary" data-translate="view-restaurant">View Restaurant</a>
+                    </div>
+                </div>
+                
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="./images/traditional-khan.jpg" alt="Traditional Khan" loading="lazy">
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-category" data-translate="traditional-category">Traditional</div>
+                        <h3 data-translate="khan-khalili-title">Khan El Khalili Café</h3>
+                        <p data-translate="khan-khalili-desc">Authentic atmosphere and local flavors</p>
+                        <a href="restaurant-detail.html?restaurant=khan-khalili" class="btn btn-secondary" data-translate="view-restaurant">View Restaurant</a>
+                    </div>
+                </div>
+                
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="./images/luxury-aswan.jpg" alt="Luxury Aswan" loading="lazy">
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-category" data-translate="luxury-category">Luxury Dining</div>
+                        <h3 data-translate="aswan-palace-title">Aswan Palace Restaurant</h3>
+                        <p data-translate="aswan-palace-desc">Elegant dining with Nubian influences</p>
+                        <a href="restaurant-detail.html?restaurant=aswan-palace" class="btn btn-secondary" data-translate="view-restaurant">View Restaurant</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Logo and Description -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="Skyward Travel" class="logo-img">
+                        <span class="logo-text">Skyward Travel</span>
+                    </div>
+                    <p class="footer-description" data-translate="Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.">Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.</p>
+                    <div class="footer-whatsapp">
+                        <a href="#" class="btn btn-whatsapp" onclick="openWhatsApp()" data-translate="Contact on WhatsApp">Contact on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Footer Navigation -->
+                <div class="footer-nav">
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Explore">Explore</h4>
+                        <ul>
+                            <li><a href="index.html" data-translate="Home">Home</a></li>
+                            <li><a href="packages.html" data-translate="Packages">Packages</a></li>
+
+                            <li><a href="about.html" data-translate="About">About</a></li>
+                            <li><a href="index.html#get-in-touch" data-translate="Contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Services">Services</h4>
+                        <ul>
+                            <li><a href="activities.html" data-translate="Activities">Activities</a></li>
+                            <li><a href="cruises.html" data-translate="Cruises">Cruises</a></li>
+                            <li><a href="restaurants.html" data-translate="Restaurants">Restaurants</a></li>
+                            <li><a href="hotel-detail.html" data-translate="Hotels">Hotels</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Contact Info">Contact Info</h4>
+                        <ul>
+                            <li><span data-translate="Phone">Phone</span>: +20 123 456 7890</li>
+                            <li><span data-translate="Email">Email</span>: info@skywardtravel.com</li>
+                            <li><span data-translate="Location">Location</span>: <span data-translate="Cairo, Egypt">Cairo, Egypt</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright" data-translate="© 2024 Skyward Travel. All rights reserved.">© 2024 Skyward Travel. All rights reserved.</p>
+                    <div class="footer-language">
+                        <span data-translate="Language">Language</span>:
+                        <button class="lang-btn footer-lang-btn" data-lang="en">English</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="ar">العربية</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="gr">Ελληνικά</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="multilingual.js"></script>
+    <script>
+        // Restaurant data
+        const restaurantData = {
+            'nile-terrace': {
+                name: 'Nile Terrace Restaurant',
+                category: 'Fine Dining',
+                location: 'Cairo, Egypt',
+                description: 'Experience the finest in Egyptian and international cuisine at our elegant Nile-side restaurant. With panoramic views of the legendary river and an atmosphere of refined sophistication.',
+                images: [
+                    './images/nile-terrace-restaurant.jpg',
+                    './images/restaurant-interior.jpg',
+                    './images/restaurant-terrace.jpg',
+                    './images/restaurant-cuisine.jpg',
+                    './images/restaurant-bar.jpg',
+                    './images/restaurant-sunset.jpg'
+                ]
+            },
+            'rooftop-cairo': {
+                name: 'Cairo Sky Lounge',
+                category: 'Rooftop Dining',
+                location: 'Cairo, Egypt',
+                description: 'Elevated dining experience with breathtaking panoramic views of Cairo\'s skyline. Modern international cuisine meets traditional Egyptian hospitality.',
+                images: [
+                    './images/rooftop-cairo.jpg',
+                    './images/rooftop-interior.jpg',
+                    './images/rooftop-view.jpg',
+                    './images/rooftop-bar.jpg'
+                ]
+            },
+            'khan-khalili': {
+                name: 'Khan El Khalili Café',
+                category: 'Traditional Café',
+                location: 'Cairo, Egypt',
+                description: 'Step into the heart of old Cairo at this authentic traditional café. Experience genuine Egyptian hospitality and time-honored recipes.',
+                images: [
+                    './images/traditional-khan.jpg',
+                    './images/khan-interior.jpg',
+                    './images/traditional-seating.jpg',
+                    './images/traditional-tea.jpg'
+                ]
+            },
+            'aswan-palace': {
+                name: 'Aswan Palace Restaurant',
+                category: 'Luxury Dining',
+                location: 'Aswan, Egypt',
+                description: 'Elegant dining experience showcasing the rich culinary traditions of Nubia. Sophisticated atmosphere with authentic regional specialties.',
+                images: [
+                    './images/luxury-aswan.jpg',
+                    './images/aswan-interior.jpg',
+                    './images/nubian-cuisine.jpg',
+                    './images/aswan-terrace.jpg'
+                ]
+            }
+        };
+        
+        // Get restaurant from URL parameter
+        const urlParams = new URLSearchParams(window.location.search);
+        const restaurantId = urlParams.get('restaurant') || 'nile-terrace';
+        const restaurant = restaurantData[restaurantId];
+        
+        if (restaurant) {
+            // Update restaurant information
+            document.getElementById('restaurantName').textContent = restaurant.name;
+            document.getElementById('restaurantCategory').textContent = restaurant.category;
+            document.getElementById('restaurantLocation').textContent = restaurant.location;
+            document.getElementById('restaurantDescription').textContent = restaurant.description;
+            document.getElementById('restaurantHeroImage').src = restaurant.images[0];
+            document.getElementById('restaurantHeroImage').alt = restaurant.name;
+            
+            // Update gallery
+            const gallery = document.getElementById('restaurantGallery');
+            gallery.innerHTML = '';
+            restaurant.images.forEach((image, index) => {
+                const galleryItem = document.createElement('div');
+                galleryItem.className = 'gallery-item';
+                galleryItem.innerHTML = `<img src="${image}" alt="${restaurant.name} - Image ${index + 1}" loading="lazy">`;
+                gallery.appendChild(galleryItem);
+            });
+            
+            // Update page title
+            document.title = `${restaurant.name} - Skyward Travel`;
+        }
+    </script>
+</body>
+</html>

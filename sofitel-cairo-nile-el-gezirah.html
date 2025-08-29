@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofitel Cairo Nile El Gezirah - Luxury Hotel on Gezira Island | Skyward Travel</title>
+    <meta name="description" content="Book Sofitel Cairo Nile El Gezirah - 5-star luxury hotel on Gezira Island. Nile views, French elegance, premium amenities. Best rates guaranteed.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/logos/favicon.ico">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        .header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+        
+        .logo {
+            height: 40px;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-link {
+            text-decoration: none;
+            color: #0057B8;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-link:hover {
+            color: #FFD700;
+        }
+        
+        /* Hotel Header */
+        .hotel-header {
+            background: white;
+            padding: 2rem 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .hotel-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0057B8;
+            margin-bottom: 0.5rem;
+        }
+        
+        .hotel-rating {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .stars {
+            color: #FFD700;
+            font-size: 1.2rem;
+        }
+        
+        .rating-score {
+            background: #0057B8;
+            color: white;
+            padding: 0.3rem 0.6rem;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        
+        .rating-text {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .hotel-address {
+            color: #666;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hotel-badges {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+        
+        .badge {
+            background: #e8f4fd;
+            color: #0057B8;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        
+        /* Gallery Section */
+        .gallery-section {
+            background: white;
+            padding: 2rem 0;
+        }
+        
+        .gallery-container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 8px;
+            height: 400px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .main-image {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .main-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        
+        .main-image img:hover {
+            transform: scale(1.05);
+        }
+        
+        .nav-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            border: none;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+            z-index: 10;
+        }
+        
+        .nav-arrow:hover {
+            background: rgba(0, 0, 0, 0.7);
+        }
+        
+        .nav-arrow-left {
+            left: 10px;
+        }
+        
+        .nav-arrow-right {
+            right: 10px;
+        }
+        
+        .image-counter {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 0.3rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            z-index: 10;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-rows: repeat(2, 1fr);
+            gap: 8px;
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
+        
+        .view-all-photos {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+        
+        /* Content Layout */
+        .content-layout {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+            padding: 2rem 0;
+        }
+        
+        .main-content {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+        }
+        
+        .sidebar {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+        
+        /* Description Section */
+        .description h2 {
+            color: #0057B8;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .description p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        
+        /* Amenities Section */
+        .amenities {
+            margin-top: 2rem;
+        }
+        
+        .amenities h2 {
+            color: #0057B8;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .amenities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        
+        .amenity-category {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+        
+        .amenity-category h3 {
+            color: #0057B8;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+        
+        .amenity-list {
+            list-style: none;
+        }
+        
+        .amenity-list li {
+            padding: 0.3rem 0;
+            color: #666;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        
+        .amenity-list li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #0057B8;
+            font-weight: bold;
+        }
+        
+        /* Booking Sidebar */
+        .booking-card {
+            border: 2px solid #0057B8;
+            border-radius: 8px;
+            padding: 1.5rem;
+        }
+        
+        .price-section {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .price-label {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .price-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #0057B8;
+        }
+        
+        .whatsapp-btn {
+            width: 100%;
+            background: #25D366;
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        
+        .whatsapp-btn:hover {
+            background: #128C7E;
+        }
+        
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+        }
+        
+        .modal-content {
+            position: relative;
+            margin: auto;
+            padding: 0;
+            width: 90%;
+            max-width: 1200px;
+            height: 90%;
+            top: 5%;
+        }
+        
+        .swiper {
+            width: 100%;
+            height: 100%;
+        }
+        
+        .swiper-slide {
+            text-align: center;
+            font-size: 18px;
+            background: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .swiper-slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 2001;
+        }
+        
+        .close:hover {
+            color: #bbb;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .gallery-container {
+                grid-template-columns: 1fr;
+                height: 300px;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: 1fr;
+            }
+            
+            .content-layout {
+                grid-template-columns: 1fr;
+            }
+            
+            .hotel-title {
+                font-size: 1.5rem;
+            }
+            
+            .nav-menu {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div>
+                <img src="assets/logos/logo.png" alt="Skyward Travel" class="logo">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="build-your-plan.html" class="nav-link">Build Your Plan</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hotel Header -->
+    <section class="hotel-header">
+        <div class="container">
+            <h1 class="hotel-title">Sofitel Cairo Nile El Gezirah</h1>
+            <div class="hotel-rating">
+                <div class="stars">★★★★★</div>
+                <div class="rating-score">8.7</div>
+                <div class="rating-text">Excellent (3,421 reviews)</div>
+            </div>
+            <div class="hotel-address">3 El Thawra Council St, Gezira Island, Cairo, Egypt</div>
+            <div class="hotel-badges">
+                <span class="badge">French Elegance</span>
+                <span class="badge">Nile Views</span>
+                <span class="badge">Spa</span>
+                <span class="badge">Gezira Island</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-container" id="galleryContainer">
+                <div class="main-image">
+                    <button class="nav-arrow nav-arrow-left" onclick="previousImage()" id="prevBtn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 18L9 12L15 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <img id="mainImage" src="./hotels/Sofitel Cairo Nile El Gezirah/1.jpg" alt="Sofitel Cairo Main View">
+                    <button class="nav-arrow nav-arrow-right" onclick="nextImage()" id="nextBtn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 6L15 12L9 18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="image-counter" id="imageCounter">1 / 1</div>
+                </div>
+
+                <button class="view-all-photos" onclick="openGalleryModal()">View all photos</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Layout -->
+    <div class="container">
+        <div class="content-layout">
+            <!-- Main Content -->
+            <div class="main-content">
+                <!-- Description -->
+                <section class="description">
+                    <h2>About this property</h2>
+                    <p>Discover the epitome of French elegance at Sofitel Cairo Nile El Gezirah, a magnificent 5-star luxury hotel gracefully positioned on the prestigious Gezira Island. This architectural masterpiece seamlessly blends French sophistication with Egyptian heritage, offering an unparalleled hospitality experience in the heart of Cairo.</p>
+                    <p>Overlooking the majestic Nile River and the vibrant cityscape, the hotel features elegantly appointed rooms and suites with contemporary French design, premium amenities, and breathtaking views. Located just minutes from Cairo's cultural treasures including the Opera House and Egyptian Museum.</p>
+                    <p>With its world-class spa, gourmet restaurants, rooftop pool, and impeccable service, Sofitel Cairo Nile El Gezirah provides a sanctuary of luxury where French art de vivre meets Egyptian warmth and hospitality.</p>
+                </section>
+
+                <!-- Amenities -->
+                <section class="amenities">
+                    <h2>Popular amenities</h2>
+                    <div class="amenities-grid">
+                        <div class="amenity-category">
+                            <h3>Recreation & Wellness</h3>
+                            <ul class="amenity-list">
+                                <li>Rooftop swimming pool</li>
+                                <li>So SPA with Nile views</li>
+                                <li>Fitness center</li>
+                                <li>Wellness treatments</li>
+                            </ul>
+                        </div>
+                        <div class="amenity-category">
+                            <h3>Dining & Entertainment</h3>
+                            <ul class="amenity-list">
+                                <li>Le Jardin restaurant</li>
+                                <li>Kebabgy rooftop dining</li>
+                                <li>So Bar & lounge</li>
+                                <li>24-hour room service</li>
+                            </ul>
+                        </div>
+                        <div class="amenity-category">
+                            <h3>Business & Services</h3>
+                            <ul class="amenity-list">
+                                <li>Business center</li>
+                                <li>Meeting facilities</li>
+                                <li>Concierge service</li>
+                                <li>24-hour front desk</li>
+                            </ul>
+                        </div>
+                        <div class="amenity-category">
+                            <h3>Connectivity & Transport</h3>
+                            <ul class="amenity-list">
+                                <li>Free WiFi</li>
+                                <li>Valet parking</li>
+                                <li>Airport shuttle</li>
+                                <li>Laundry service</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <div class="booking-card">
+                    <div class="price-section">
+                        <div class="price-label">Starting from</div>
+                        <div class="price-value">Contact for rates</div>
+                    </div>
+                    <button class="whatsapp-btn" onclick="bookViaWhatsApp()">
+                        <span>📱</span>
+                        Book via WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <span class="close" onclick="closeGalleryModal()">&times;</span>
+        <div class="modal-content">
+            <div class="swiper gallerySwiper">
+                <div class="swiper-wrapper" id="swiperWrapper">
+                    <!-- Swiper slides will be loaded dynamically -->
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <script>
+        // Hotel images array - dynamically loaded from folder
+        let hotelImages = [];
+        let currentImageIndex = 0;
+        let swiper;
+        
+        // Load images from hotel folder
+        function loadHotelImages() {
+            const hotelFolder = './hotels/Sofitel Cairo Nile El Gezirah/';
+            
+            // Actual hotel image names
+            const commonImageNames = [
+                '1.jpg', '2.jpg', '3.jpg', '4.jpg', 
+                '5.jpg', '6.jpg', '7.jpg', '8.jpg',
+                '9.jpg', '10.jpg', '11.jpg', '12.jpg', 
+                '13.jpg', '14.jpg', '15.jpg', '16.jpg'
+            ];
+            
+            hotelImages = [];
+            
+            // Load all images directly
+            commonImageNames.forEach(imageName => {
+                hotelImages.push({
+                    src: hotelFolder + imageName,
+                    alt: `Sofitel Cairo ${imageName.split('.')[0]}`
+                });
+            });
+            
+            // Set main image
+            if (hotelImages.length > 0) {
+                document.getElementById('mainImage').src = hotelImages[0].src;
+                updateImageCounter();
+            }
+            
+            
+        }
+        
+
+        
+        // Change main image
+        function changeMainImage(src) {
+            document.getElementById('mainImage').src = src;
+            // Update current index
+            currentImageIndex = hotelImages.findIndex(img => img.src === src);
+            updateImageCounter();
+        }
+        
+        // Navigate to previous image
+        function previousImage() {
+            if (hotelImages.length === 0) return;
+            currentImageIndex = (currentImageIndex - 1 + hotelImages.length) % hotelImages.length;
+            document.getElementById('mainImage').src = hotelImages[currentImageIndex].src;
+            updateImageCounter();
+        }
+        
+        // Navigate to next image
+        function nextImage() {
+            if (hotelImages.length === 0) return;
+            currentImageIndex = (currentImageIndex + 1) % hotelImages.length;
+            document.getElementById('mainImage').src = hotelImages[currentImageIndex].src;
+            updateImageCounter();
+        }
+        
+        // Update image counter
+        function updateImageCounter() {
+            const counter = document.getElementById('imageCounter');
+            if (counter && hotelImages.length > 0) {
+                counter.textContent = `${currentImageIndex + 1} / ${hotelImages.length}`;
+            }
+        }
+        
+        // Open gallery modal
+        function openGalleryModal() {
+            const modal = document.getElementById('galleryModal');
+            const swiperWrapper = document.getElementById('swiperWrapper');
+            
+            // Clear existing slides
+            swiperWrapper.innerHTML = '';
+            
+            // Add slides
+            hotelImages.forEach(image => {
+                const slide = document.createElement('div');
+                slide.className = 'swiper-slide';
+                slide.innerHTML = `<img src="${image.src}" alt="${image.alt}"/>`;
+                swiperWrapper.appendChild(slide);
+            });
+            
+            modal.style.display = 'block';
+            
+            // Initialize Swiper
+            swiper = new Swiper('.gallerySwiper', {
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                keyboard: {
+                    enabled: true,
+                },
+                loop: true,
+                zoom: {
+                    maxRatio: 3,
+                }
+            });
+        }
+        
+        // Close gallery modal
+        function closeGalleryModal() {
+            const modal = document.getElementById('galleryModal');
+            modal.style.display = 'none';
+            if (swiper) {
+                swiper.destroy(true, true);
+            }
+        }
+        
+        // Book via WhatsApp
+        function bookViaWhatsApp() {
+            const message = encodeURIComponent('Hello! I\'m interested in booking Sofitel Cairo Nile El Gezirah. Could you please provide me with availability and rates?');
+            window.open(`https://wa.me/201234567890?text=${message}`, '_blank');
+        }
+        
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('galleryModal');
+            if (event.target === modal) {
+                closeGalleryModal();
+            }
+        }
+        
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadHotelImages();
+        });
+    </script>
+</body>
+</html>

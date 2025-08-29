@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cruises - Skyward Travel</title>
+    <meta name="description" content="Experience luxury cruises along the Nile River and Red Sea with Skyward Travel. Unforgettable journeys through Egypt's waterways.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <a href="index.html" class="logo">
+                        <img src="./image/logo.png" alt="Skyward Travel" class="logo-img">
+                        <span class="logo-text">Skyward Travel</span>
+                    </a>
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link" data-translate="nav-home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="packages.html" class="nav-link" data-translate="nav-packages">Packages</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link" data-translate="nav-about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="index.html#get-in-touch" class="nav-link" data-translate="nav-contact">Contact</a>
+                        </li>
+                        <li class="nav-item mobile-language-switcher">
+                            <div class="mobile-lang-container">
+                                <span class="mobile-lang-label" data-translate="Language">Language</span>
+                                <div class="mobile-lang-buttons">
+                                    <button class="lang-btn mobile-lang-btn active" data-lang="en">English</button>
+                                    <button class="lang-btn mobile-lang-btn" data-lang="ar">العربية</button>
+                                    <button class="lang-btn mobile-lang-btn" data-lang="gr">Ελληνικά</button>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="language-switcher" aria-label="Language switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ar">AR</button>
+                    <button class="lang-btn" data-lang="gr">GR</button>
+                </div>
+                </div>
+                
+                <div class="nav-toggle" id="navToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Category Hero Section -->
+    <section class="category-hero">
+        <div class="category-hero-image">
+            <img src="./image/egypt-nile.jpg" alt="Luxury Cruises" loading="eager">
+            <div class="category-hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="category-hero-content">
+                <h1 data-translate="cruises-category-title">Luxury Cruises</h1>
+                <p data-translate="cruises-category-subtitle">Sail through Egypt's legendary waterways in comfort and style</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cruises Grid -->
+    <section class="category-items">
+        <div class="container">
+            <div class="items-grid">
+                <div class="item-card" data-aos="fade-up">
+                    <div class="item-image">
+                        <img src="./image/egypt-nile.jpg" alt="Nile River Cruise" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="cruise-nile-luxury-title">Luxury Nile Cruise</h3>
+                        <p data-translate="cruise-nile-luxury-desc">Experience the ultimate luxury aboard our premium Nile cruise ships with world-class amenities.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openCruiseDetail('nile-luxury')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="item-image">
+                        <img src="./image/2 luxor.jpg" alt="Classic Nile Journey" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="cruise-nile-classic-title">Classic Nile Journey</h3>
+                        <p data-translate="cruise-nile-classic-desc">Discover ancient Egypt on a traditional cruise from Luxor to Aswan with guided excursions.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openCruiseDetail('nile-classic')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="item-image">
+                        <img src="./image/egypt-nile.jpg" alt="Red Sea Cruise" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="cruise-red-sea-title">Red Sea Adventure</h3>
+                        <p data-translate="cruise-red-sea-desc">Explore pristine coral reefs and crystal-clear waters on our Red Sea cruise experience.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openCruiseDetail('red-sea')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="item-image">
+                        <img src="./image/2 luxor.jpg" alt="Dahabiya Cruise" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="cruise-dahabiya-title">Dahabiya Sailing</h3>
+                        <p data-translate="cruise-dahabiya-desc">Sail on a traditional Egyptian sailboat for an intimate and authentic Nile experience.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openCruiseDetail('dahabiya')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="item-image">
+                        <img src="./image/egypt-nile.jpg" alt="Lake Nasser Cruise" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="cruise-lake-nasser-title">Lake Nasser Expedition</h3>
+                        <p data-translate="cruise-lake-nasser-desc">Journey to remote temples and monuments on the tranquil waters of Lake Nasser.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openCruiseDetail('lake-nasser')">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="item-image">
+                        <img src="./image/2 luxor.jpg" alt="Sunset Cruise" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 data-translate="cruise-sunset-title">Sunset Felucca</h3>
+                        <p data-translate="cruise-sunset-desc">Enjoy magical sunsets aboard traditional felucca boats on the peaceful Nile waters.</p>
+                        <a href="#" class="btn btn-primary" data-translate="view-details" onclick="openCruiseDetail('sunset-felucca')">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cruise Detail Modal -->
+    <div id="cruiseDetailModal" class="detail-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeCruiseDetail()">&times;</span>
+            
+            <!-- Cruise Detail Hero -->
+            <div class="detail-hero">
+                <img id="detailCruiseHeroImage" src="" alt="" loading="lazy">
+                <div class="detail-hero-overlay"></div>
+                <div class="detail-hero-content">
+                    <h2 id="detailCruiseName"></h2>
+                </div>
+            </div>
+            
+            <!-- Cruise Detail Content -->
+            <div class="detail-content">
+                <div class="detail-description">
+                    <h3 data-translate="cruise-about-title">About This Cruise</h3>
+                    <p id="detailCruiseDescription"></p>
+                </div>
+                
+                <div class="detail-gallery">
+                    <h3 data-translate="cruise-gallery-title">Gallery</h3>
+                    <div id="detailCruiseGallery" class="gallery-grid"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Logo and Description -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="Skyward Travel" class="logo-img">
+                        <span class="logo-text">Skyward Travel</span>
+                    </div>
+                    <p class="footer-description" data-translate="Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.">Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.</p>
+                    <div class="footer-whatsapp">
+                        <a href="#" class="btn btn-whatsapp" onclick="openWhatsApp()" data-translate="Contact on WhatsApp">Contact on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Footer Navigation -->
+                <div class="footer-nav">
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Explore">Explore</h4>
+                        <ul>
+                            <li><a href="index.html" data-translate="Home">Home</a></li>
+                            <li><a href="packages.html" data-translate="Packages">Packages</a></li>
+
+                            <li><a href="about.html" data-translate="About">About</a></li>
+                            <li><a href="index.html#get-in-touch" data-translate="Contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Services">Services</h4>
+                        <ul>
+                            <li><a href="activities.html" data-translate="Activities">Activities</a></li>
+                            <li><a href="cruises.html" data-translate="Cruises">Cruises</a></li>
+                            <li><a href="restaurants.html" data-translate="Restaurants">Restaurants</a></li>
+                            <li><a href="hotel-detail.html" data-translate="Hotels">Hotels</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Contact Info">Contact Info</h4>
+                        <ul>
+                            <li><span data-translate="Phone">Phone</span>: +20 123 456 7890</li>
+                            <li><span data-translate="Email">Email</span>: info@skywardtravel.com</li>
+                            <li><span data-translate="Location">Location</span>: <span data-translate="Cairo, Egypt">Cairo, Egypt</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright" data-translate="© 2024 Skyward Travel. All rights reserved.">© 2024 Skyward Travel. All rights reserved.</p>
+                    <div class="footer-language">
+                        <span data-translate="Language">Language</span>:
+                        <button class="lang-btn footer-lang-btn" data-lang="en">English</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="ar">العربية</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="gr">Ελληνικά</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script src="multilingual.js"></script>
+</body>
+</html>

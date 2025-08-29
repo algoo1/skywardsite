@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="cruise-detail-title">Cruise Details - Skyward Travel</title>
+    <meta name="description" data-translate="cruise-detail-description" content="Experience luxury Nile cruises with Skyward Travel. Premium river cruising with exceptional service and comfort.">
+    <meta name="keywords" content="Nile cruise, luxury cruise, Egypt cruise, river cruise, Skyward Travel">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" data-translate="cruise-detail-title" content="Cruise Details - Skyward Travel">
+    <meta property="og:description" data-translate="cruise-detail-description" content="Experience luxury Nile cruises with Skyward Travel.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./images/cruise-hero.jpg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="./images/cruise-hero.jpg">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="assets/logos/logo.png" alt="Skyward Travel Logo" class="logo">
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link" data-translate="Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="packages.html" class="nav-link" data-translate="Packages">Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="build-your-plan.html" class="nav-link" data-translate="Build Your Plan">Build Your Plan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#about" class="nav-link" data-translate="About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#get-in-touch" class="nav-link" data-translate="Contact">Contact</a>
+                    </li>
+                    <li class="nav-item mobile-language-switcher">
+                        <div class="mobile-lang-container">
+                            <span class="mobile-lang-label" data-translate="Language">Language</span>
+                            <div class="mobile-lang-buttons">
+                                <button class="lang-btn mobile-lang-btn active" data-lang="en">English</button>
+                                <button class="lang-btn mobile-lang-btn" data-lang="ar">العربية</button>
+                                <button class="lang-btn mobile-lang-btn" data-lang="gr">Ελληνικά</button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                <div class="language-switcher" aria-label="Language switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ar">AR</button>
+                    <button class="lang-btn" data-lang="gr">GR</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Cruise Hero Section -->
+    <section class="cruise-hero">
+        <div class="cruise-hero-image">
+            <img id="cruiseHeroImage" src="./images/nile-cruise-luxury.jpg" alt="Cruise" loading="eager">
+            <div class="cruise-hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="cruise-hero-content">
+                <div class="cruise-category" id="cruiseCategory" data-translate="cruise-category">Luxury Cruise</div>
+                <h1 id="cruiseName" data-translate="cruise-name">Royal Nile Luxury Cruise</h1>
+                <p id="cruiseRoute" data-translate="cruise-route">Aswan to Luxor</p>
+                <div class="cruise-highlights">
+                    <span class="highlight" data-translate="cruise-duration">4 Days / 3 Nights</span>
+                    <span class="highlight" data-translate="cruise-capacity">72 Guests</span>
+                    <span class="highlight" data-translate="cruise-luxury">5-Star Luxury</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cruise Details -->
+    <section class="cruise-details">
+        <div class="container">
+            <div class="cruise-content">
+                <div class="cruise-main">
+                    <!-- Cruise Description -->
+                    <div class="cruise-section">
+                        <h2 data-translate="cruise-description-title">Cruise Overview</h2>
+                        <p id="cruiseDescription" data-translate="cruise-description-text">Embark on an unforgettable journey along the legendary Nile River aboard our luxury cruise vessel. This premium experience combines the timeless beauty of ancient Egypt with modern comfort and exceptional service. Sail between magnificent temples, historic sites, and vibrant local communities while enjoying world-class amenities and personalized attention.</p>
+                        
+                        <p data-translate="cruise-description-text2">Our carefully curated itinerary takes you through Egypt's most treasured archaeological sites, from the majestic temples of Aswan to the royal tombs of Luxor. Each day brings new discoveries, guided by expert Egyptologists who bring ancient history to life with captivating stories and insights.</p>
+                    </div>
+
+                    <!-- Cruise Gallery -->
+                    <div class="cruise-section">
+                        <h2 data-translate="cruise-gallery-title">Cruise Gallery</h2>
+                        <div class="cruise-gallery" id="cruiseGallery">
+                            <div class="gallery-item">
+                                <img src="./images/nile-cruise-luxury.jpg" alt="Cruise Exterior" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/cruise-suite.jpg" alt="Luxury Suite" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/cruise-dining.jpg" alt="Fine Dining" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/cruise-deck.jpg" alt="Sun Deck" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/cruise-spa.jpg" alt="Spa & Wellness" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/cruise-sunset.jpg" alt="Nile Sunset" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cruise Itinerary -->
+                    <div class="cruise-section">
+                        <h2 data-translate="cruise-itinerary-title">4-Day Itinerary</h2>
+                        <div class="itinerary-days">
+                            <div class="day-item">
+                                <div class="day-header">
+                                    <h3 data-translate="day-1-title">Day 1 - Aswan Embarkation</h3>
+                                    <span class="day-location" data-translate="day-1-location">Aswan</span>
+                                </div>
+                                <div class="day-content">
+                                    <ul>
+                                        <li data-translate="day-1-item-1">Welcome aboard and suite check-in</li>
+                                        <li data-translate="day-1-item-2">Visit to Philae Temple</li>
+                                        <li data-translate="day-1-item-3">High Dam and Unfinished Obelisk tour</li>
+                                        <li data-translate="day-1-item-4">Welcome dinner and evening entertainment</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="day-item">
+                                <div class="day-header">
+                                    <h3 data-translate="day-2-title">Day 2 - Kom Ombo & Edfu</h3>
+                                    <span class="day-location" data-translate="day-2-location">Sailing North</span>
+                                </div>
+                                <div class="day-content">
+                                    <ul>
+                                        <li data-translate="day-2-item-1">Morning sailing to Kom Ombo</li>
+                                        <li data-translate="day-2-item-2">Explore Kom Ombo Temple</li>
+                                        <li data-translate="day-2-item-3">Afternoon sail to Edfu</li>
+                                        <li data-translate="day-2-item-4">Visit Edfu Temple (Temple of Horus)</li>
+                                        <li data-translate="day-2-item-5">Evening Nubian show</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="day-item">
+                                <div class="day-header">
+                                    <h3 data-translate="day-3-title">Day 3 - Luxor West Bank</h3>
+                                    <span class="day-location" data-translate="day-3-location">Luxor</span>
+                                </div>
+                                <div class="day-content">
+                                    <ul>
+                                        <li data-translate="day-3-item-1">Valley of the Kings exploration</li>
+                                        <li data-translate="day-3-item-2">Temple of Queen Hatshepsut</li>
+                                        <li data-translate="day-3-item-3">Colossi of Memnon photo stop</li>
+                                        <li data-translate="day-3-item-4">Traditional Egyptian cooking class</li>
+                                        <li data-translate="day-3-item-5">Farewell gala dinner</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="day-item">
+                                <div class="day-header">
+                                    <h3 data-translate="day-4-title">Day 4 - Luxor Disembarkation</h3>
+                                    <span class="day-location" data-translate="day-4-location">Luxor</span>
+                                </div>
+                                <div class="day-content">
+                                    <ul>
+                                        <li data-translate="day-4-item-1">Karnak Temple complex tour</li>
+                                        <li data-translate="day-4-item-2">Luxor Temple visit</li>
+                                        <li data-translate="day-4-item-3">Final breakfast aboard</li>
+                                        <li data-translate="day-4-item-4">Disembarkation and transfers</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cruise Amenities -->
+                    <div class="cruise-section">
+                        <h2 data-translate="cruise-amenities-title">Onboard Amenities</h2>
+                        <div class="amenities-grid">
+                            <div class="amenity-category">
+                                <h3 data-translate="amenities-accommodation">Accommodation</h3>
+                                <ul>
+                                    <li data-translate="amenity-suites">Luxury suites with Nile views</li>
+                                    <li data-translate="amenity-balcony">Private balconies</li>
+                                    <li data-translate="amenity-marble">Marble bathrooms</li>
+                                    <li data-translate="amenity-amenities">Premium amenities</li>
+                                    <li data-translate="amenity-service">24-hour room service</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="amenity-category">
+                                <h3 data-translate="amenities-dining">Dining & Entertainment</h3>
+                                <ul>
+                                    <li data-translate="amenity-restaurant">Fine dining restaurant</li>
+                                    <li data-translate="amenity-lounge">Panoramic lounge bar</li>
+                                    <li data-translate="amenity-entertainment">Nightly entertainment</li>
+                                    <li data-translate="amenity-cuisine">International & local cuisine</li>
+                                    <li data-translate="amenity-beverages">Premium beverages</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="amenity-category">
+                                <h3 data-translate="amenities-wellness">Wellness & Recreation</h3>
+                                <ul>
+                                    <li data-translate="amenity-spa">Onboard spa services</li>
+                                    <li data-translate="amenity-pool">Swimming pool</li>
+                                    <li data-translate="amenity-sundeck">Spacious sun deck</li>
+                                    <li data-translate="amenity-fitness">Fitness facilities</li>
+                                    <li data-translate="amenity-library">Reading library</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="amenity-category">
+                                <h3 data-translate="amenities-services">Services</h3>
+                                <ul>
+                                    <li data-translate="amenity-guide">Expert Egyptologist guides</li>
+                                    <li data-translate="amenity-concierge">Personal concierge</li>
+                                    <li data-translate="amenity-laundry">Laundry service</li>
+                                    <li data-translate="amenity-wifi">Complimentary WiFi</li>
+                                    <li data-translate="amenity-transfers">Airport transfers</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cruise Sidebar -->
+                <div class="cruise-sidebar">
+                    <!-- Quick Info -->
+                    <div class="sidebar-card">
+                        <h3 data-translate="cruise-quick-info">Cruise Information</h3>
+                        <div class="info-item">
+                            <span data-translate="cruise-duration-label">Duration:</span>
+                            <span data-translate="cruise-duration-value">4 Days / 3 Nights</span>
+                        </div>
+                        <div class="info-item">
+                            <span data-translate="cruise-route-label">Route:</span>
+                            <span data-translate="cruise-route-value">Aswan to Luxor</span>
+                        </div>
+                        <div class="info-item">
+                            <span data-translate="cruise-capacity-label">Capacity:</span>
+                            <span data-translate="cruise-capacity-value">72 Guests</span>
+                        </div>
+                        <div class="info-item">
+                            <span data-translate="cruise-style-label">Style:</span>
+                            <span data-translate="cruise-style-value">5-Star Luxury</span>
+                        </div>
+                    </div>
+
+                    <!-- What's Included -->
+                    <div class="sidebar-card">
+                        <h3 data-translate="cruise-included-title">What's Included</h3>
+                        <ul class="included-list">
+                            <li data-translate="included-accommodation">Luxury suite accommodation</li>
+                            <li data-translate="included-meals">All meals and beverages</li>
+                            <li data-translate="included-excursions">Guided shore excursions</li>
+                            <li data-translate="included-entertainment">Evening entertainment</li>
+                            <li data-translate="included-transfers">Airport transfers</li>
+                            <li data-translate="included-wifi">Complimentary WiFi</li>
+                        </ul>
+                    </div>
+
+                    <!-- Booking CTA -->
+                    <div class="sidebar-card cta-card">
+                        <h3 data-translate="cruise-booking-title">Book This Cruise</h3>
+                        <p data-translate="cruise-booking-text">Experience the magic of the Nile in ultimate luxury and comfort.</p>
+                        <a href="https://wa.me/1234567890?text=I'm interested in booking the Royal Nile Luxury Cruise" class="btn btn-whatsapp" target="_blank">
+                            <span data-translate="book-whatsapp">Book on WhatsApp</span>
+                        </a>
+                        <div class="contact-options">
+                            <p data-translate="cruise-contact-text">Questions about this cruise?</p>
+                            <a href="contact.html" class="btn btn-secondary" data-translate="contact-us">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Cruises -->
+    <section class="related-cruises">
+        <div class="container">
+            <h2 data-translate="related-cruises-title">Other Luxury Cruises</h2>
+            <div class="cruises-grid">
+                <div class="cruise-card">
+                    <div class="cruise-image">
+                        <img src="./images/lake-nasser-cruise.jpg" alt="Lake Nasser Cruise" loading="lazy">
+                    </div>
+                    <div class="cruise-info">
+                        <div class="cruise-category" data-translate="lake-cruise-category">Lake Cruise</div>
+                        <h3 data-translate="lake-nasser-title">Lake Nasser Cruise</h3>
+                        <p data-translate="lake-nasser-desc">Explore ancient Nubian temples</p>
+                        <a href="cruise-detail.html?cruise=lake-nasser" class="btn btn-secondary" data-translate="view-cruise">View Cruise</a>
+                    </div>
+                </div>
+                
+                <div class="cruise-card">
+                    <div class="cruise-image">
+                        <img src="./images/dahabiya-cruise.jpg" alt="Dahabiya Cruise" loading="lazy">
+                    </div>
+                    <div class="cruise-info">
+                        <div class="cruise-category" data-translate="traditional-cruise-category">Traditional</div>
+                        <h3 data-translate="dahabiya-title">Traditional Dahabiya</h3>
+                        <p data-translate="dahabiya-desc">Intimate sailing experience</p>
+                        <a href="cruise-detail.html?cruise=dahabiya" class="btn btn-secondary" data-translate="view-cruise">View Cruise</a>
+                    </div>
+                </div>
+                
+                <div class="cruise-card">
+                    <div class="cruise-image">
+                        <img src="./images/red-sea-cruise.jpg" alt="Red Sea Cruise" loading="lazy">
+                    </div>
+                    <div class="cruise-info">
+                        <div class="cruise-category" data-translate="sea-cruise-category">Sea Cruise</div>
+                        <h3 data-translate="red-sea-title">Red Sea Explorer</h3>
+                        <p data-translate="red-sea-desc">Coastal luxury and diving</p>
+                        <a href="cruise-detail.html?cruise=red-sea" class="btn btn-secondary" data-translate="view-cruise">View Cruise</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Logo and Description -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="Skyward Travel" class="logo-img">
+                        <span class="logo-text">Skyward Travel</span>
+                    </div>
+                    <p class="footer-description" data-translate="Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.">Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.</p>
+                    <div class="footer-whatsapp">
+                        <a href="#" class="btn btn-whatsapp" onclick="openWhatsApp()" data-translate="Contact on WhatsApp">Contact on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Footer Navigation -->
+                <div class="footer-nav">
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Explore">Explore</h4>
+                        <ul>
+                            <li><a href="index.html" data-translate="Home">Home</a></li>
+                            <li><a href="packages.html" data-translate="Packages">Packages</a></li>
+                            <li><a href="build-your-plan.html" data-translate="Build Your Plan">Build Your Plan</a></li>
+                            <li><a href="about.html" data-translate="About">About</a></li>
+                            <li><a href="index.html#get-in-touch" data-translate="Contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Services">Services</h4>
+                        <ul>
+                            <li><a href="activities.html" data-translate="Activities">Activities</a></li>
+                            <li><a href="cruises.html" data-translate="Cruises">Cruises</a></li>
+                            <li><a href="restaurants.html" data-translate="Restaurants">Restaurants</a></li>
+                            <li><a href="hotel-detail.html" data-translate="Hotels">Hotels</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Contact Info">Contact Info</h4>
+                        <ul>
+                            <li><span data-translate="Phone">Phone</span>: +20 123 456 7890</li>
+                            <li><span data-translate="Email">Email</span>: info@skywardtravel.com</li>
+                            <li><span data-translate="Location">Location</span>: <span data-translate="Cairo, Egypt">Cairo, Egypt</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright" data-translate="© 2024 Skyward Travel. All rights reserved.">© 2024 Skyward Travel. All rights reserved.</p>
+                    <div class="footer-language">
+                        <span data-translate="Language">Language</span>:
+                        <button class="lang-btn footer-lang-btn" data-lang="en">English</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="ar">العربية</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="gr">Ελληνικά</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="multilingual.js"></script>
+    <script>
+        // Cruise data
+        const cruiseData = {
+            'royal-nile': {
+                name: 'Royal Nile Luxury Cruise',
+                category: 'Luxury Cruise',
+                route: 'Aswan to Luxor',
+                description: 'Embark on an unforgettable journey along the legendary Nile River aboard our luxury cruise vessel. This premium experience combines the timeless beauty of ancient Egypt with modern comfort and exceptional service.',
+                images: [
+                    './images/nile-cruise-luxury.jpg',
+                    './images/cruise-suite.jpg',
+                    './images/cruise-dining.jpg',
+                    './images/cruise-deck.jpg',
+                    './images/cruise-spa.jpg',
+                    './images/cruise-sunset.jpg'
+                ]
+            },
+            'lake-nasser': {
+                name: 'Lake Nasser Cruise',
+                category: 'Lake Cruise',
+                route: 'Aswan to Abu Simbel',
+                description: 'Discover the hidden treasures of Nubia aboard our exclusive Lake Nasser cruise. Journey to remote temples and archaeological sites accessible only by water.',
+                images: [
+                    './images/lake-nasser-cruise.jpg',
+                    './images/abu-simbel.jpg',
+                    './images/nubian-temples.jpg',
+                    './images/lake-sunset.jpg'
+                ]
+            },
+            'dahabiya': {
+                name: 'Traditional Dahabiya',
+                category: 'Traditional Sailing',
+                route: 'Aswan to Luxor',
+                description: 'Experience the Nile as ancient travelers did aboard our traditional dahabiya sailboat. This intimate cruise offers a peaceful and authentic journey.',
+                images: [
+                    './images/dahabiya-cruise.jpg',
+                    './images/dahabiya-deck.jpg',
+                    './images/sailing-sunset.jpg',
+                    './images/traditional-dining.jpg'
+                ]
+            },
+            'red-sea': {
+                name: 'Red Sea Explorer',
+                category: 'Sea Cruise',
+                route: 'Hurghada Coastal',
+                description: 'Explore the pristine waters of the Red Sea aboard our luxury yacht. Perfect for diving enthusiasts and those seeking coastal luxury.',
+                images: [
+                    './images/red-sea-cruise.jpg',
+                    './images/diving-deck.jpg',
+                    './images/coral-reef.jpg',
+                    './images/sea-sunset.jpg'
+                ]
+            }
+        };
+        
+        // Get cruise from URL parameter
+        const urlParams = new URLSearchParams(window.location.search);
+        const cruiseId = urlParams.get('cruise') || 'royal-nile';
+        const cruise = cruiseData[cruiseId];
+        
+        if (cruise) {
+            // Update cruise information
+            document.getElementById('cruiseName').textContent = cruise.name;
+            document.getElementById('cruiseCategory').textContent = cruise.category;
+            document.getElementById('cruiseRoute').textContent = cruise.route;
+            document.getElementById('cruiseDescription').textContent = cruise.description;
+            document.getElementById('cruiseHeroImage').src = cruise.images[0];
+            document.getElementById('cruiseHeroImage').alt = cruise.name;
+            
+            // Update gallery
+            const gallery = document.getElementById('cruiseGallery');
+            gallery.innerHTML = '';
+            cruise.images.forEach((image, index) => {
+                const galleryItem = document.createElement('div');
+                galleryItem.className = 'gallery-item';
+                galleryItem.innerHTML = `<img src="${image}" alt="${cruise.name} - Image ${index + 1}" loading="lazy">`;
+                gallery.appendChild(galleryItem);
+            });
+            
+            // Update page title
+            document.title = `${cruise.name} - Skyward Travel`;
+        }
+    </script>
+</body>
+</html>

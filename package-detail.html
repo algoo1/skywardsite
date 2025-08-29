@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="package-detail-title">Luxury Egypt Package - Skyward Travel</title>
+    <meta name="description" data-translate="package-detail-description" content="Experience the ultimate luxury travel package in Egypt with Skyward Travel. Premium accommodations, exclusive activities, and personalized service.">
+    <meta name="keywords" content="luxury travel, Egypt packages, premium tours, Skyward Travel">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" data-translate="package-detail-title" content="Luxury Egypt Package - Skyward Travel">
+    <meta property="og:description" data-translate="package-detail-description" content="Experience the ultimate luxury travel package in Egypt with Skyward Travel.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./images/package-hero.jpg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="./images/package-hero.jpg">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="assets/logos/logo.png" alt="Skyward Travel Logo" class="logo">
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link" data-translate="Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="packages.html" class="nav-link active" data-translate="Packages">Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="build-your-plan.html" class="nav-link" data-translate="Build Your Plan">Build Your Plan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#about" class="nav-link" data-translate="About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#get-in-touch" class="nav-link" data-translate="Contact">Contact</a>
+                    </li>
+                    <li class="nav-item mobile-language-switcher">
+                        <div class="mobile-lang-container">
+                            <span class="mobile-lang-label" data-translate="Language">Language</span>
+                            <div class="mobile-lang-buttons">
+                                <button class="lang-btn mobile-lang-btn active" data-lang="en">English</button>
+                                <button class="lang-btn mobile-lang-btn" data-lang="ar">العربية</button>
+                                <button class="lang-btn mobile-lang-btn" data-lang="gr">Ελληνικά</button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                <div class="language-switcher" aria-label="Language switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ar">AR</button>
+                    <button class="lang-btn" data-lang="gr">GR</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Package Hero Section -->
+    <section class="package-hero">
+        <div class="package-hero-image">
+            <img src="./images/package-hero.jpg" alt="Luxury Egypt Package" loading="eager">
+            <div class="package-hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="package-hero-content">
+                <h1 data-translate="package-hero-title">Luxury Egypt Experience</h1>
+                <p data-translate="package-hero-subtitle">Discover the wonders of ancient Egypt with unparalleled luxury and comfort</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About this Package -->
+    <section class="package-about">
+        <div class="container">
+            <h2 data-translate="package-about-title">About this Package</h2>
+            <p data-translate="package-about-text">Embark on an extraordinary journey through Egypt's most captivating destinations, where ancient wonders meet modern luxury. This meticulously crafted experience unveils the mysteries of pharaohs while ensuring every moment is steeped in comfort and elegance. From the iconic pyramids that have stood sentinel for millennia to the tranquil waters of the legendary Nile, each day brings new discoveries and unforgettable encounters. Our expert guides, passionate about Egypt's rich heritage, will lead you through hidden temples, vibrant markets, and archaeological marvels that few travelers ever witness. This isn't just a vacation—it's a transformative journey that connects you with one of humanity's greatest civilizations while indulging in the finest accommodations, gourmet cuisine, and personalized service that defines true luxury travel.</p>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="package-gallery-section">
+        <div class="container">
+            <h2 data-translate="package-gallery-title">Gallery</h2>
+            <div class="package-gallery">
+                <div class="gallery-item">
+                    <img src="./images/egypt-pyramids.jpg" alt="Pyramids of Giza" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="./images/egypt-nile.jpg" alt="Nile River" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="./images/egypt-temple.jpg" alt="Ancient Temple" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="./images/egypt-luxury-hotel.jpg" alt="Luxury Hotel" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inclusions / Exclusions -->
+    <section class="package-inclusions">
+        <div class="container">
+            <div class="inclusions-exclusions">
+                <div class="inclusions-column">
+                    <h2 data-translate="package-inclusions-title">What's Included</h2>
+                    <ul class="inclusions-list">
+                        <li class="inclusion-item">
+                            <span class="checkmark">✓</span>
+                            <span data-translate="inclusion-flights">Premium business class flights</span>
+                        </li>
+                        <li class="inclusion-item">
+                            <span class="checkmark">✓</span>
+                            <span data-translate="inclusion-accommodation">Luxury 5-star accommodations</span>
+                        </li>
+                        <li class="inclusion-item">
+                            <span class="checkmark">✓</span>
+                            <span data-translate="inclusion-meals">All gourmet meals and beverages</span>
+                        </li>
+                        <li class="inclusion-item">
+                            <span class="checkmark">✓</span>
+                            <span data-translate="inclusion-transport">Private luxury transportation</span>
+                        </li>
+                        <li class="inclusion-item">
+                            <span class="checkmark">✓</span>
+                            <span data-translate="inclusion-guide">Expert multilingual guides</span>
+                        </li>
+                        <li class="inclusion-item">
+                            <span class="checkmark">✓</span>
+                            <span data-translate="inclusion-activities">All entrance fees and activities</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="exclusions-column">
+                    <h2 data-translate="package-exclusions-title">What's Not Included</h2>
+                    <ul class="exclusions-list">
+                        <li class="exclusion-item">
+                            <span class="cross">✗</span>
+                            <span data-translate="exclusion-visa">Visa fees and documentation</span>
+                        </li>
+                        <li class="exclusion-item">
+                            <span class="cross">✗</span>
+                            <span data-translate="exclusion-insurance">Travel insurance</span>
+                        </li>
+                        <li class="exclusion-item">
+                            <span class="cross">✗</span>
+                            <span data-translate="exclusion-personal">Personal expenses and shopping</span>
+                        </li>
+                        <li class="exclusion-item">
+                            <span class="cross">✗</span>
+                            <span data-translate="exclusion-tips">Gratuities and tips</span>
+                        </li>
+                        <li class="exclusion-item">
+                            <span class="cross">✗</span>
+                            <span data-translate="exclusion-optional">Optional activities not listed</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Included -->
+    <section class="package-activities">
+        <div class="container">
+            <h2 data-translate="package-activities-title">Activities Included</h2>
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="./images/egypt-pyramids.jpg" alt="Pyramids Tour" loading="lazy">
+                    </div>
+                    <div class="activity-content">
+                        <h3 data-translate="activity-pyramids">Pyramids of Giza Private Tour</h3>
+                        <p data-translate="activity-pyramids-desc">Exclusive access to the Great Pyramid with expert Egyptologist guide.</p>
+                    </div>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="./images/egypt-nile.jpg" alt="Nile Cruise" loading="lazy">
+                    </div>
+                    <div class="activity-content">
+                        <h3 data-translate="activity-nile">Luxury Nile Cruise</h3>
+                        <p data-translate="activity-nile-desc">Premium cruise with gourmet dining and entertainment.</p>
+                    </div>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="./images/egypt-temple.jpg" alt="Valley of Kings" loading="lazy">
+                    </div>
+                    <div class="activity-content">
+                        <h3 data-translate="activity-valley">Valley of the Kings</h3>
+                        <p data-translate="activity-valley-desc">Private exploration of ancient pharaohs' tombs.</p>
+                    </div>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="./images/egypt-luxury-hotel.jpg" alt="Museum Tour" loading="lazy">
+                    </div>
+                    <div class="activity-content">
+                        <h3 data-translate="activity-museum">Egyptian Museum VIP Tour</h3>
+                        <p data-translate="activity-museum-desc">Behind-the-scenes access to rare artifacts and treasures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommended Hotels -->
+    <section class="package-hotels">
+        <div class="container">
+            <h2 data-translate="package-hotels-title">Recommended Hotels</h2>
+            <div class="hotels-grid">
+                <div class="hotel-card">
+                    <div class="hotel-image">
+                        <img src="./hotels/four-seasons-cairo/four-seasons-cairo-1.jpg" alt="Four Seasons Cairo" loading="lazy">
+                    </div>
+                    <div class="hotel-content">
+                        <h3>Four Seasons Cairo</h3>
+                        <p data-translate="hotel-cairo-desc">Experience unparalleled luxury on the banks of the legendary Nile River, where modern elegance meets timeless Egyptian hospitality.</p>
+                        <a href="https://booking.com" target="_blank" class="btn btn-primary" data-translate="view-booking">View on Booking.com</a>
+                    </div>
+                </div>
+                <div class="hotel-card">
+                    <div class="hotel-image">
+                        <img src="./hotels/sofitel-luxor/sofitel-luxor-1.jpg" alt="Sofitel Luxor" loading="lazy">
+                    </div>
+                    <div class="hotel-content">
+                        <h3>Sofitel Luxor</h3>
+                        <p data-translate="hotel-luxor-desc">Historic elegance in the heart of ancient Thebes, offering sophisticated comfort steps away from magnificent temples.</p>
+                        <a href="https://booking.com" target="_blank" class="btn btn-primary" data-translate="view-booking">View on Booking.com</a>
+                    </div>
+                </div>
+                <div class="hotel-card">
+                    <div class="hotel-image">
+                        <img src="./hotels/four-seasons-cairo/four-seasons-cairo-1.jpg" alt="Steigenberger Nile Palace" loading="lazy">
+                    </div>
+                    <div class="hotel-content">
+                        <h3>Steigenberger Nile Palace</h3>
+                        <p data-translate="hotel-steigenberger-desc">Contemporary luxury with panoramic Nile views, featuring world-class amenities and exceptional service in downtown Luxor.</p>
+                        <a href="https://booking.com" target="_blank" class="btn btn-primary" data-translate="view-booking">View on Booking.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="package-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-translate="package-contact-title">Ready to Book Your Dream Journey?</h2>
+                <p data-translate="package-contact-text">Contact our travel experts to customize this package perfectly for you</p>
+                <a href="https://wa.me/1234567890" class="btn btn-whatsapp" target="_blank">
+                    <span data-translate="whatsapp-cta">Book on WhatsApp</span>
+                </a>
+                <div class="contact-info">
+                    <p><strong data-translate="phone-label">Phone:</strong> <a href="tel:+1234567890">+123 456 7890</a></p>
+                    <p><strong data-translate="email-label">Email:</strong> <a href="mailto:info@skywardtravel.com">info@skywardtravel.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Logo and Description -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="Skyward Travel" class="logo-img">
+                        <span class="logo-text">Skyward Travel</span>
+                    </div>
+                    <p class="footer-description" data-translate="Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.">Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.</p>
+                    <div class="footer-whatsapp">
+                        <a href="#" class="btn btn-whatsapp" onclick="openWhatsApp()" data-translate="Contact on WhatsApp">Contact on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Footer Navigation -->
+                <div class="footer-nav">
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Explore">Explore</h4>
+                        <ul>
+                            <li><a href="index.html" data-translate="Home">Home</a></li>
+                            <li><a href="packages.html" data-translate="Packages">Packages</a></li>
+                            <li><a href="build-your-plan.html" data-translate="Build Your Plan">Build Your Plan</a></li>
+                            <li><a href="about.html" data-translate="About">About</a></li>
+                            <li><a href="index.html#get-in-touch" data-translate="Contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Services">Services</h4>
+                        <ul>
+                            <li><a href="activities.html" data-translate="Activities">Activities</a></li>
+                            <li><a href="cruises.html" data-translate="Cruises">Cruises</a></li>
+                            <li><a href="restaurants.html" data-translate="Restaurants">Restaurants</a></li>
+                            <li><a href="hotel-detail.html" data-translate="Hotels">Hotels</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Contact Info">Contact Info</h4>
+                        <ul>
+                            <li><span data-translate="Phone">Phone</span>: +20 123 456 7890</li>
+                            <li><span data-translate="Email">Email</span>: info@skywardtravel.com</li>
+                            <li><span data-translate="Location">Location</span>: <span data-translate="Cairo, Egypt">Cairo, Egypt</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright" data-translate="© 2024 Skyward Travel. All rights reserved.">© 2024 Skyward Travel. All rights reserved.</p>
+                    <div class="footer-language">
+                        <span data-translate="Language">Language</span>:
+                        <button class="lang-btn footer-lang-btn" data-lang="en">English</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="ar">العربية</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="gr">Ελληνικά</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="multilingual.js"></script>
+</body>
+</html>

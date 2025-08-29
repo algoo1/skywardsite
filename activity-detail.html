@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="activity-detail-title">Activity Details - Skyward Travel</title>
+    <meta name="description" data-translate="activity-detail-description" content="Discover extraordinary activities and experiences with Skyward Travel. Premium tours and adventures in Egypt.">
+    <meta name="keywords" content="Egypt activities, tours, experiences, Skyward Travel, adventure">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" data-translate="activity-detail-title" content="Activity Details - Skyward Travel">
+    <meta property="og:description" data-translate="activity-detail-description" content="Discover extraordinary activities and experiences with Skyward Travel.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./images/activity-hero.jpg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="./images/activity-hero.jpg">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="assets/logos/logo.png" alt="Skyward Travel Logo" class="logo">
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link" data-translate="Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="packages.html" class="nav-link" data-translate="Packages">Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="build-your-plan.html" class="nav-link" data-translate="Build Your Plan">Build Your Plan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#about" class="nav-link" data-translate="About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#get-in-touch" class="nav-link" data-translate="Contact">Contact</a>
+                    </li>
+                    <li class="nav-item mobile-language-switcher">
+                        <div class="mobile-lang-container">
+                            <span class="mobile-lang-label" data-translate="Language">Language</span>
+                            <div class="mobile-lang-buttons">
+                                <button class="lang-btn mobile-lang-btn active" data-lang="en">English</button>
+                                <button class="lang-btn mobile-lang-btn" data-lang="ar">العربية</button>
+                                <button class="lang-btn mobile-lang-btn" data-lang="gr">Ελληνικά</button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                <div class="language-switcher" aria-label="Language switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ar">AR</button>
+                    <button class="lang-btn" data-lang="gr">GR</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Activity Hero Section -->
+    <section class="activity-hero">
+        <div class="activity-hero-image">
+            <img id="activityHeroImage" src="./images/pyramids-tour.jpg" alt="Activity" loading="eager">
+            <div class="activity-hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="activity-hero-content">
+                <div class="activity-category" id="activityCategory" data-translate="activity-category">Cultural Tour</div>
+                <h1 id="activityName" data-translate="activity-name">Pyramids of Giza Private Tour</h1>
+                <p id="activityLocation" data-translate="activity-location">Giza, Egypt</p>
+                <div class="activity-highlights">
+                    <span class="highlight" data-translate="activity-duration">Full Day</span>
+                    <span class="highlight" data-translate="activity-group">Private Group</span>
+                    <span class="highlight" data-translate="activity-guide">Expert Guide</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activity Details -->
+    <section class="activity-details">
+        <div class="container">
+            <div class="activity-content">
+                <div class="activity-main">
+                    <!-- Activity Description -->
+                    <div class="activity-section">
+                        <h2 data-translate="activity-description-title">Experience Overview</h2>
+                        <p id="activityDescription" data-translate="activity-description-text">Embark on an extraordinary journey to one of the world's most iconic archaeological sites. This private tour of the Pyramids of Giza offers an intimate exploration of ancient Egypt's most magnificent monuments. Walk in the footsteps of pharaohs as you discover the Great Pyramid, the Sphinx, and the surrounding complex with your expert Egyptologist guide.</p>
+                        
+                        <p data-translate="activity-description-text2">Your personalized experience includes exclusive access to areas typically closed to general visitors, providing unique photo opportunities and deeper insights into the construction techniques and historical significance of these ancient wonders. This carefully curated tour ensures you experience the magic of the pyramids away from the crowds.</p>
+                    </div>
+
+                    <!-- Activity Gallery -->
+                    <div class="activity-section">
+                        <h2 data-translate="activity-gallery-title">Activity Gallery</h2>
+                        <div class="activity-gallery" id="activityGallery">
+                            <div class="gallery-item">
+                                <img src="./images/pyramids-tour.jpg" alt="Pyramids Tour" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/sphinx-view.jpg" alt="Sphinx View" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/pyramid-interior.jpg" alt="Pyramid Interior" loading="lazy">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./images/camel-ride.jpg" alt="Camel Experience" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- What's Included -->
+                    <div class="activity-section">
+                        <h2 data-translate="activity-included-title">What's Included</h2>
+                        <div class="included-grid">
+                            <div class="included-category">
+                                <h3 data-translate="included-tour">Tour Experience</h3>
+                                <ul>
+                                    <li data-translate="included-guide">Expert Egyptologist guide</li>
+                                    <li data-translate="included-private">Private tour experience</li>
+                                    <li data-translate="included-entrance">All entrance fees</li>
+                                    <li data-translate="included-photography">Photography assistance</li>
+                                    <li data-translate="included-insights">Historical insights</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="included-category">
+                                <h3 data-translate="included-transport">Transportation</h3>
+                                <ul>
+                                    <li data-translate="included-pickup">Hotel pickup & drop-off</li>
+                                    <li data-translate="included-vehicle">Air-conditioned vehicle</li>
+                                    <li data-translate="included-driver">Professional driver</li>
+                                    <li data-translate="included-fuel">All fuel costs</li>
+                                    <li data-translate="included-parking">Parking fees</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="included-category">
+                                <h3 data-translate="included-extras">Additional Services</h3>
+                                <ul>
+                                    <li data-translate="included-water">Complimentary water</li>
+                                    <li data-translate="included-refreshments">Light refreshments</li>
+                                    <li data-translate="included-assistance">24/7 support</li>
+                                    <li data-translate="included-flexibility">Flexible timing</li>
+                                    <li data-translate="included-customization">Tour customization</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Itinerary -->
+                    <div class="activity-section">
+                        <h2 data-translate="activity-itinerary-title">Tour Itinerary</h2>
+                        <div class="itinerary-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-time">8:00 AM</div>
+                                <div class="timeline-content">
+                                    <h4 data-translate="itinerary-pickup">Hotel Pickup</h4>
+                                    <p data-translate="itinerary-pickup-desc">Comfortable pickup from your hotel in Cairo or Giza</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-time">9:00 AM</div>
+                                <div class="timeline-content">
+                                    <h4 data-translate="itinerary-great-pyramid">Great Pyramid</h4>
+                                    <p data-translate="itinerary-great-pyramid-desc">Explore the last remaining Wonder of the Ancient World</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-time">11:00 AM</div>
+                                <div class="timeline-content">
+                                    <h4 data-translate="itinerary-sphinx">The Great Sphinx</h4>
+                                    <p data-translate="itinerary-sphinx-desc">Discover the mysteries of this ancient guardian</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-time">12:30 PM</div>
+                                <div class="timeline-content">
+                                    <h4 data-translate="itinerary-panoramic">Panoramic Views</h4>
+                                    <p data-translate="itinerary-panoramic-desc">Capture stunning photos from the best vantage points</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-time">2:00 PM</div>
+                                <div class="timeline-content">
+                                    <h4 data-translate="itinerary-return">Return Journey</h4>
+                                    <p data-translate="itinerary-return-desc">Comfortable return to your hotel</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Activity Sidebar -->
+                <div class="activity-sidebar">
+                    <!-- Quick Info -->
+                    <div class="sidebar-card">
+                        <h3 data-translate="activity-quick-info">Quick Information</h3>
+                        <div class="info-item">
+                            <span data-translate="activity-duration-label">Duration:</span>
+                            <span data-translate="activity-duration-value">6 hours</span>
+                        </div>
+                        <div class="info-item">
+                            <span data-translate="activity-group-size">Group Size:</span>
+                            <span data-translate="activity-group-size-value">Private (1-15 people)</span>
+                        </div>
+                        <div class="info-item">
+                            <span data-translate="activity-language">Languages:</span>
+                            <span data-translate="activity-language-value">English, Arabic</span>
+                        </div>
+                        <div class="info-item">
+                            <span data-translate="activity-pickup">Pickup:</span>
+                            <span data-translate="activity-pickup-value">Hotel included</span>
+                        </div>
+                    </div>
+
+                    <!-- Important Notes -->
+                    <div class="sidebar-card">
+                        <h3 data-translate="activity-notes-title">Important Notes</h3>
+                        <ul class="notes-list">
+                            <li data-translate="note-comfortable-shoes">Wear comfortable walking shoes</li>
+                            <li data-translate="note-sun-protection">Bring sun protection</li>
+                            <li data-translate="note-camera">Camera recommended</li>
+                            <li data-translate="note-water">Stay hydrated</li>
+                            <li data-translate="note-respect">Respect local customs</li>
+                        </ul>
+                    </div>
+
+                    <!-- Booking CTA -->
+                    <div class="sidebar-card cta-card">
+                        <h3 data-translate="activity-booking-title">Book This Experience</h3>
+                        <p data-translate="activity-booking-text">Create unforgettable memories with this exclusive tour experience.</p>
+                        <a href="https://wa.me/1234567890?text=I'm interested in booking the Pyramids of Giza Private Tour" class="btn btn-whatsapp" target="_blank">
+                            <span data-translate="book-whatsapp">Book on WhatsApp</span>
+                        </a>
+                        <div class="contact-options">
+                            <p data-translate="activity-contact-text">Questions about this tour?</p>
+                            <a href="index.html#get-in-touch" class="btn btn-secondary" data-translate="contact-us">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Activities -->
+    <section class="related-activities">
+        <div class="container">
+            <h2 data-translate="related-activities-title">Other Amazing Experiences</h2>
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="./images/nile-cruise.jpg" alt="Nile Cruise" loading="lazy">
+                    </div>
+                    <div class="activity-info">
+                        <div class="activity-category" data-translate="cruise-category">Cruise</div>
+                        <h3 data-translate="nile-cruise-title">Luxury Nile Cruise</h3>
+                        <p data-translate="nile-cruise-desc">Sail the legendary Nile in luxury</p>
+                        <a href="activity-detail.html?activity=nile-cruise" class="btn btn-secondary" data-translate="view-activity">View Experience</a>
+                    </div>
+                </div>
+                
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="./images/desert-safari.jpg" alt="Desert Safari" loading="lazy">
+                    </div>
+                    <div class="activity-info">
+                        <div class="activity-category" data-translate="adventure-category">Adventure</div>
+                        <h3 data-translate="desert-safari-title">Desert Safari Adventure</h3>
+                        <p data-translate="desert-safari-desc">Explore the mystical Egyptian desert</p>
+                        <a href="activity-detail.html?activity=desert-safari" class="btn btn-secondary" data-translate="view-activity">View Experience</a>
+                    </div>
+                </div>
+                
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="./images/temple-tour.jpg" alt="Temple Tour" loading="lazy">
+                    </div>
+                    <div class="activity-info">
+                        <div class="activity-category" data-translate="cultural-category">Cultural</div>
+                        <h3 data-translate="temple-tour-title">Ancient Temples Tour</h3>
+                        <p data-translate="temple-tour-desc">Discover Egypt's sacred temples</p>
+                        <a href="activity-detail.html?activity=temple-tour" class="btn btn-secondary" data-translate="view-activity">View Experience</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Activity data
+        const activityData = {
+            'pyramids-tour': {
+                name: 'Pyramids of Giza Private Tour',
+                category: 'Cultural Tour',
+                location: 'Giza, Egypt',
+                description: 'Embark on an extraordinary journey to one of the world\'s most iconic archaeological sites. This private tour of the Pyramids of Giza offers an intimate exploration of ancient Egypt\'s most magnificent monuments.',
+                images: [
+                    './images/pyramids-tour.jpg',
+                    './images/sphinx-view.jpg',
+                    './images/pyramid-interior.jpg',
+                    './images/camel-ride.jpg'
+                ]
+            },
+            'nile-cruise': {
+                name: 'Luxury Nile Cruise',
+                category: 'Cruise Experience',
+                location: 'Aswan to Luxor',
+                description: 'Experience the timeless beauty of Egypt aboard a luxury Nile cruise. Sail between ancient temples and modern cities while enjoying world-class amenities and personalized service.',
+                images: [
+                    './images/nile-cruise.jpg',
+                    './images/cruise-deck.jpg',
+                    './images/cruise-dining.jpg',
+                    './images/cruise-sunset.jpg'
+                ]
+            },
+            'desert-safari': {
+                name: 'Desert Safari Adventure',
+                category: 'Adventure Tour',
+                location: 'Western Desert, Egypt',
+                description: 'Discover the mystical beauty of Egypt\'s Western Desert on this thrilling safari adventure. Experience Bedouin culture, stunning landscapes, and unforgettable stargazing.',
+                images: [
+                    './images/desert-safari.jpg',
+                    './images/desert-camp.jpg',
+                    './images/desert-sunset.jpg',
+                    './images/desert-stars.jpg'
+                ]
+            },
+            'temple-tour': {
+                name: 'Ancient Temples Tour',
+                category: 'Cultural Experience',
+                location: 'Luxor, Egypt',
+                description: 'Journey through Egypt\'s most sacred temples and discover the spiritual heart of ancient civilization. Explore Karnak, Luxor Temple, and the Valley of the Kings with expert guides.',
+                images: [
+                    './images/temple-tour.jpg',
+                    './images/karnak-temple.jpg',
+                    './images/luxor-temple.jpg',
+                    './images/valley-kings.jpg'
+                ]
+            }
+        };
+        
+        // Get activity from URL parameter
+        const urlParams = new URLSearchParams(window.location.search);
+        const activityId = urlParams.get('activity') || 'pyramids-tour';
+        const activity = activityData[activityId];
+        
+        if (activity) {
+            // Update activity information
+            document.getElementById('activityName').textContent = activity.name;
+            document.getElementById('activityCategory').textContent = activity.category;
+            document.getElementById('activityLocation').textContent = activity.location;
+            document.getElementById('activityDescription').textContent = activity.description;
+            document.getElementById('activityHeroImage').src = activity.images[0];
+            document.getElementById('activityHeroImage').alt = activity.name;
+            
+            // Update gallery
+            const gallery = document.getElementById('activityGallery');
+            gallery.innerHTML = '';
+            activity.images.forEach((image, index) => {
+                const galleryItem = document.createElement('div');
+                galleryItem.className = 'gallery-item';
+                galleryItem.innerHTML = `<img src="${image}" alt="${activity.name} - Image ${index + 1}" loading="lazy">`;
+                gallery.appendChild(galleryItem);
+            });
+            
+            // Update page title
+            document.title = `${activity.name} - Skyward Travel`;
+        }
+    </script>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Logo and Description -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="Skyward Travel" class="logo-img">
+                        <span class="logo-text">Skyward Travel</span>
+                    </div>
+                    <p class="footer-description" data-translate="Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.">Your gateway to extraordinary journeys. Founded in 2024, we craft premium travel experiences that create lasting memories.</p>
+                    <div class="footer-whatsapp">
+                        <a href="#" class="btn btn-whatsapp" onclick="openWhatsApp()" data-translate="Contact on WhatsApp">Contact on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Footer Navigation -->
+                <div class="footer-nav">
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Explore">Explore</h4>
+                        <ul>
+                            <li><a href="index.html" data-translate="Home">Home</a></li>
+                            <li><a href="packages.html" data-translate="Packages">Packages</a></li>
+
+                            <li><a href="about.html" data-translate="About">About</a></li>
+                            <li><a href="index.html#get-in-touch" data-translate="Contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Services">Services</h4>
+                        <ul>
+                            <li><a href="activities.html" data-translate="Activities">Activities</a></li>
+                            <li><a href="cruises.html" data-translate="Cruises">Cruises</a></li>
+                            <li><a href="restaurants.html" data-translate="Restaurants">Restaurants</a></li>
+                            <li><a href="hotel-detail.html" data-translate="Hotels">Hotels</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-column">
+                        <h4 data-translate="Contact Info">Contact Info</h4>
+                        <ul>
+                            <li><span data-translate="Phone">Phone</span>: +20 123 456 7890</li>
+                            <li><span data-translate="Email">Email</span>: info@skywardtravel.com</li>
+                            <li><span data-translate="Location">Location</span>: <span data-translate="Cairo, Egypt">Cairo, Egypt</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright" data-translate="© 2024 Skyward Travel. All rights reserved.">© 2024 Skyward Travel. All rights reserved.</p>
+                    <div class="footer-language">
+                        <span data-translate="Language">Language</span>:
+                        <button class="lang-btn footer-lang-btn" data-lang="en">English</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="ar">العربية</button>
+                        <button class="lang-btn footer-lang-btn" data-lang="gr">Ελληνικά</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="multilingual.js"></script>
+</body>
+</html>
